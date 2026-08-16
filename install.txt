@@ -1,0 +1,1231 @@
+-- west build: making build dir /workdir/testi2/build pristine
+-- west build: generating a build system
+-- Application: /workdir/testi2
+-- CMake version: 3.28.3
+-- Found Python3: /opt/python/venv/bin/python3 (found suitable version "3.12.3", minimum required is "3.12") found components: Interpreter 
+-- Cache files will be written to: /root/.cache/zephyr
+-- Zephyr version: 4.4.99 (/workdir/zephyrproject/zephyr)
+-- Found west (found suitable version "1.5.0", minimum required is "0.14.0")
+-- Board: rpi_pico, qualifiers: rp2040
+-- Found host-tools: zephyr 1.0.1 (/opt/toolchains/zephyr-sdk-1.0.1)
+-- Found toolchain: zephyr 1.0.1 (/opt/toolchains/zephyr-sdk-1.0.1)
+-- Found Dtc: /opt/toolchains/zephyr-sdk-1.0.1/hosttools/sysroots/x86_64-pokysdk-linux/usr/bin/dtc (found suitable version "1.7.0", minimum required is "1.4.6") 
+-- Found BOARD.dts: /workdir/zephyrproject/zephyr/boards/raspberrypi/rpi_pico/rpi_pico.dts
+-- Found devicetree overlay: /workdir/testi2/boards/rpi_pico.overlay
+-- Generated zephyr.dts: /workdir/testi2/build/zephyr/zephyr.dts
+-- Generated pickled edt: /workdir/testi2/build/zephyr/edt.pickle
+-- Generated devicetree_generated.h: /workdir/testi2/build/zephyr/include/generated/zephyr/devicetree_generated.h
+Parsing /workdir/zephyrproject/zephyr/Kconfig
+Loaded configuration '/workdir/zephyrproject/zephyr/boards/raspberrypi/rpi_pico/rpi_pico_defconfig'
+Merged configuration '/workdir/testi2/prj.conf'
+Configuration saved to '/workdir/testi2/build/zephyr/.config'
+Kconfig header saved to '/workdir/testi2/build/zephyr/include/generated/zephyr/autoconf.h'
+-- Found Ccache: /usr/local/bin/ccache (found suitable version "4.13.2", minimum required is "4.12") 
+-- Found GnuLd: /opt/toolchains/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/arm-zephyr-eabi/bin/ld.bfd (found version "2.43.1") 
+-- The C compiler identification is GNU 14.3.0
+-- The CXX compiler identification is GNU 14.3.0
+-- The ASM compiler identification is GNU
+-- Found assembler: /opt/toolchains/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc
+-- Using ccache: /usr/local/bin/ccache
+-- Found gen_kobject_list: /workdir/zephyrproject/zephyr/scripts/build/gen_kobject_list.py
+-- Configuring done (6.1s)
+-- Generating done (0.1s)
+-- Build files have been written to: /workdir/testi2/build
+-- west build: building application
+[1/170] Preparing syscall dependency handling
+
+[2/170] Creating directories for 'second_stage_bootloader'
+[3/170] No download step for 'second_stage_bootloader'
+[4/170] No update step for 'second_stage_bootloader'
+[5/170] Generating misc/generated/syscalls_subdirs.trigger
+[6/170] No patch step for 'second_stage_bootloader'
+[7/170] Generating include/generated/zephyr/version.h
+-- Zephyr version: 4.4.99 (/workdir/zephyrproject/zephyr), build: v4.4.0-10213-gca0da250b5b1
+[8/170] Performing configure step for 'second_stage_bootloader'
+-- The C compiler identification is GNU 14.3.0
+-- The CXX compiler identification is GNU 14.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /opt/toolchains/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /opt/toolchains/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- The ASM compiler identification is GNU
+-- Found assembler: /opt/toolchains/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc
+-- Configuring done (0.3s)
+-- Generating done (0.0s)
+-- Build files have been written to: /workdir/testi2/build/bootloader
+[9/170] Performing build step for 'second_stage_bootloader'
+[1/2] Building ASM object CMakeFiles/boot_stage2.dir/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2040/boot_stage2/boot2_w25q080.S.obj
+[2/2] Linking ASM executable boot_stage2
+[10/170] No install step for 'second_stage_bootloader'
+[11/170] Completed 'second_stage_bootloader'
+[12/170] Generating misc/generated/syscalls.json, misc/generated/struct_tags.json
+[13/170] Generating include/generated/device-api-sections.ld, include/generated/device-api-sections.cmake
+[14/170] Generating include/generated/zephyr/syscall_dispatch.c, include/generated/zephyr/syscall_exports_llext.c, syscall_weakdefs_llext.c, include/generated/zephyr/syscall_list.h
+[15/170] Generating include/generated/zephyr/kobj-types-enum.h, include/generated/zephyr/otype-to-str.h, include/generated/zephyr/otype-to-size.h
+[16/170] Generating include/generated/zephyr/driver-validation.h
+[17/170] Building C object zephyr/lib/heap/CMakeFiles/heap_constants.dir/heap_constants.c.obj
+[18/170] Generating ../../include/generated/zephyr/heap_constants.h
+[19/170] Building C object zephyr/CMakeFiles/offsets.dir/arch/arm/core/offsets/offsets.c.obj
+[20/170] Generating include/generated/zephyr/offsets.h
+[21/170] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/dec.c.obj
+[22/170] Building C object zephyr/CMakeFiles/zephyr.dir/lib/libc/validate_libc.c.obj
+[23/170] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/boot_banner.c.obj
+[24/170] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf_packaged.c.obj
+[25/170] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf_complete.c.obj
+[26/170] Building C object zephyr/CMakeFiles/zephyr.dir/lib/heap/heap.c.obj
+[27/170] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/printk.c.obj
+[28/170] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/assert.c.obj
+[29/170] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/mpsc_pbuf.c.obj
+[30/170] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/atomic_c.c.obj
+[31/170] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/hex.c.obj
+[32/170] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/clock.c.obj
+[33/170] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/set.c.obj
+[34/170] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/timeutil.c.obj
+[35/170] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/bitmask.c.obj
+[36/170] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/ring_buffer.c.obj
+[37/170] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/rb.c.obj
+[38/170] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/last_section_id.c.obj
+[39/170] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/bitarray.c.obj
+[40/170] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/getopt/getopt.c.obj
+[41/170] Building C object zephyr/CMakeFiles/zephyr.dir/misc/generated/configs.c.obj
+[42/170] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/getopt/getopt_common.c.obj
+[43/170] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/logging/log_cache.c.obj
+[44/170] Building C object zephyr/CMakeFiles/zephyr.dir/soc/raspberrypi/rpi_pico/common/soc.c.obj
+[45/170] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/logging/log_core.c.obj
+[46/170] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/logging/log_mgmt.c.obj
+[47/170] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/logging/log_output.c.obj
+[48/170] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/tracing/tracing_none.c.obj
+[49/170] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/logging/log_msg.c.obj
+[50/170] Building C object zephyr/arch/common/CMakeFiles/arch__common.dir/sw_isr_common.c.obj
+[51/170] Building C object zephyr/arch/common/CMakeFiles/arch__common.dir/init.c.obj
+[52/170] Building C object zephyr/arch/common/CMakeFiles/arch__common.dir/instr_mem.c.obj
+[53/170] Building C object zephyr/CMakeFiles/zephyr.dir/kernel/sys/sem.c.obj
+[54/170] Building C object zephyr/CMakeFiles/zephyr.dir/kernel/sys/thread_entry.c.obj
+[55/170] Building C object zephyr/arch/common/CMakeFiles/arch__common.dir/xip.c.obj
+[56/170] Building C object zephyr/arch/common/CMakeFiles/isr_tables.dir/isr_tables.c.obj
+[57/170] Building C object zephyr/arch/arch/arm/core/CMakeFiles/arch__arm__core.dir/fatal.c.obj
+[58/170] Building ASM object zephyr/arch/arch/arm/core/CMakeFiles/arch__arm__core.dir/nmi_on_reset.S.obj
+[59/170] Building C object zephyr/arch/arch/arm/core/CMakeFiles/arch__arm__core.dir/tls.c.obj
+[60/170] Building C object zephyr/arch/arch/arm/core/CMakeFiles/arch__arm__core.dir/nmi.c.obj
+[61/170] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/fault.c.obj
+[62/170] Building ASM object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/fault_s.S.obj
+[63/170] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/logging/backends/log_backend_uart.c.obj
+[64/170] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/thread.c.obj
+[65/170] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/scb.c.obj
+[66/170] Linking C static library zephyr/arch/arch/arm/core/libarch__arm__core.a
+[67/170] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/prep_c.c.obj
+[68/170] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/irq_manage.c.obj
+[69/170] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/fpu.c.obj
+[70/170] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/exc_exit.c.obj
+[71/170] Linking C static library zephyr/arch/common/libisr_tables.a
+[72/170] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/thread_abort.c.obj
+[73/170] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/irq_init.c.obj
+[74/170] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/isr_wrapper.c.obj
+[75/170] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/cpu_idle.c.obj
+[76/170] Building ASM object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/__aeabi_read_tp.S.obj
+[77/170] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/assert.c.obj
+[78/170] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/cbprintf.c.obj
+[79/170] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/chk_fail.c.obj
+[80/170] Linking C static library zephyr/arch/common/libarch__common.a
+[81/170] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/errno_wrap.c.obj
+[82/170] Building ASM object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/vector_table.S.obj
+[83/170] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/locks.c.obj
+[84/170] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/exit.c.obj
+[85/170] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/time/time.c.obj
+[86/170] Building ASM object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/reset.S.obj
+[87/170] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/stdlib/abort.c.obj
+[88/170] Building ASM object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/svc.S.obj
+[89/170] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/stdio.c.obj
+[90/170] Building C object zephyr/subsys/portability/posix/c_lib_ext/CMakeFiles/subsys__portability__posix__c_lib_ext.dir/fnmatch.c.obj
+[91/170] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/errno/errno.c.obj
+[92/170] Building C object zephyr/subsys/portability/posix/c_lib_ext/CMakeFiles/subsys__portability__posix__c_lib_ext.dir/getentropy.c.obj
+[93/170] Linking C static library zephyr/libzephyr.a
+[94/170] Building C object zephyr/subsys/portability/posix/c_lib_ext/CMakeFiles/subsys__portability__posix__c_lib_ext.dir/getopt_shim.c.obj
+[95/170] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/stdlib/malloc.c.obj
+[96/170] Building C object zephyr/drivers/console/CMakeFiles/drivers__console.dir/uart_console.c.obj
+[97/170] Building C object zephyr/drivers/clock_control/CMakeFiles/drivers__clock_control.dir/clock_control_rpi_pico.c.obj
+[98/170] Building C object zephyr/drivers/pinctrl/CMakeFiles/drivers__pinctrl.dir/common.c.obj
+[99/170] Generating linker_zephyr_pre0.cmd
+[100/170] Building ASM object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/swap_helper.S.obj
+[101/170] Building C object zephyr/drivers/gpio/CMakeFiles/drivers__gpio.dir/gpio_rpi_pico.c.obj
+[102/170] Building C object zephyr/drivers/i2c/CMakeFiles/drivers__i2c.dir/i2c_common.c.obj
+[103/170] Building C object zephyr/drivers/i2c/CMakeFiles/drivers__i2c.dir/i2c_dw.c.obj
+[104/170] Building C object zephyr/drivers/pinctrl/CMakeFiles/drivers__pinctrl.dir/pinctrl_rpi_pico.c.obj
+[105/170] Linking C static library zephyr/drivers/console/libdrivers__console.a
+[106/170] Building C object zephyr/CMakeFiles/zephyr_pre0.dir/misc/empty_file.c.obj
+[107/170] Linking C static library zephyr/subsys/portability/posix/c_lib_ext/libsubsys__portability__posix__c_lib_ext.a
+[108/170] Building C object zephyr/drivers/reset/CMakeFiles/drivers__reset.dir/reset_rpi_pico.c.obj
+[109/170] Linking C static library zephyr/lib/libc/picolibc/liblib__libc__picolibc.a
+[110/170] Linking C static library zephyr/lib/libc/common/liblib__libc__common.a
+[111/170] Linking C static library zephyr/drivers/clock_control/libdrivers__clock_control.a
+[112/170] Linking C static library zephyr/drivers/gpio/libdrivers__gpio.a
+[113/170] Building C object zephyr/drivers/serial/CMakeFiles/drivers__serial.dir/uart_pl011.c.obj
+[114/170] Building C object modules/hal_rpi_pico/CMakeFiles/modules__hal_rpi_pico.dir/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_pll/pll.c.obj
+[115/170] Linking C static library zephyr/arch/arch/arm/core/cortex_m/libarch__arm__core__cortex_m.a
+[116/170] Building C object modules/hal_rpi_pico/CMakeFiles/modules__hal_rpi_pico.dir/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_clocks/clocks.c.obj
+[117/170] Building C object modules/hal_rpi_pico/CMakeFiles/modules__hal_rpi_pico.dir/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_xosc/xosc.c.obj
+[118/170] Linking C static library zephyr/drivers/reset/libdrivers__reset.a
+[119/170] Building C object modules/hal_rpi_pico/CMakeFiles/modules__hal_rpi_pico.dir/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.obj
+[120/170] Building C object zephyr/drivers/timer/CMakeFiles/drivers__timer.dir/cortex_m_systick.c.obj
+[121/170] Linking C static library zephyr/drivers/i2c/libdrivers__i2c.a
+[122/170] Linking C static library zephyr/drivers/pinctrl/libdrivers__pinctrl.a
+[123/170] Building C object zephyr/drivers/timer/CMakeFiles/drivers__timer.dir/sys_clock_init.c.obj
+[124/170] Building ASM object modules/hal_rpi_pico/CMakeFiles/modules__hal_rpi_pico.dir/__/__/bootloader/boot_stage2.S.obj
+[125/170] Building C object modules/hal_rpi_pico/CMakeFiles/modules__hal_rpi_pico.dir/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/pico_bootrom/bootrom.c.obj
+[126/170] Building C object modules/hal_rpi_pico/CMakeFiles/modules__hal_rpi_pico.dir/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2040/pico_platform/platform.c.obj
+[127/170] Building C object modules/hal_rpi_pico/CMakeFiles/modules__hal_rpi_pico.dir/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_ticks/ticks.c.obj
+[128/170] Building C object modules/hal_rpi_pico/CMakeFiles/modules__hal_rpi_pico.dir/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_gpio/gpio.c.obj
+[129/170] Linking C static library zephyr/drivers/serial/libdrivers__serial.a
+[130/170] Building C object zephyr/kernel/CMakeFiles/kernel.dir/main_weak.c.obj
+[131/170] Building C object zephyr/kernel/CMakeFiles/kernel.dir/device.c.obj
+[132/170] Building C object zephyr/kernel/CMakeFiles/kernel.dir/init.c.obj
+[133/170] Building C object zephyr/kernel/CMakeFiles/kernel.dir/version.c.obj
+[134/170] Building C object zephyr/kernel/CMakeFiles/kernel.dir/kheap.c.obj
+[135/170] Building C object zephyr/kernel/CMakeFiles/kernel.dir/busy_wait.c.obj
+[136/170] Building C object zephyr/kernel/CMakeFiles/kernel.dir/fatal.c.obj
+[137/170] Linking C static library zephyr/drivers/timer/libdrivers__timer.a
+[138/170] Building C object zephyr/kernel/CMakeFiles/kernel.dir/mem_slab.c.obj
+[139/170] Building C object zephyr/kernel/CMakeFiles/kernel.dir/float.c.obj
+[140/170] Building C object zephyr/kernel/CMakeFiles/kernel.dir/mailbox.c.obj
+[141/170] Building C object zephyr/kernel/CMakeFiles/kernel.dir/idle.c.obj
+[142/170] Building C object zephyr/kernel/CMakeFiles/kernel.dir/msg_q.c.obj
+[143/170] Building C object zephyr/kernel/CMakeFiles/kernel.dir/queue.c.obj
+[144/170] Building C object zephyr/kernel/CMakeFiles/kernel.dir/mutex.c.obj
+[145/170] Building C object zephyr/kernel/CMakeFiles/kernel.dir/stack.c.obj
+[146/170] Linking C static library modules/hal_rpi_pico/libmodules__hal_rpi_pico.a
+[147/170] Building C object zephyr/kernel/CMakeFiles/kernel.dir/sem.c.obj
+[148/170] Building C object zephyr/kernel/CMakeFiles/kernel.dir/work.c.obj
+[149/170] Building C object zephyr/kernel/CMakeFiles/kernel.dir/system_work_q.c.obj
+[150/170] Building C object zephyr/kernel/CMakeFiles/kernel.dir/thread.c.obj
+[151/170] Building C object zephyr/kernel/CMakeFiles/kernel.dir/sched.c.obj
+[152/170] Building C object zephyr/kernel/CMakeFiles/kernel.dir/condvar.c.obj
+[153/170] Building C object zephyr/kernel/CMakeFiles/kernel.dir/pipe.c.obj
+[154/170] Building C object zephyr/kernel/CMakeFiles/kernel.dir/sleep.c.obj
+[155/170] Building C object zephyr/kernel/CMakeFiles/kernel.dir/timeslicing.c.obj
+[156/170] Building C object zephyr/kernel/CMakeFiles/kernel.dir/scheduler.c.obj
+[157/170] Building C object zephyr/kernel/CMakeFiles/kernel.dir/timeout.c.obj
+[158/170] Building C object zephyr/kernel/CMakeFiles/kernel.dir/dynamic_disabled.c.obj
+[159/170] Building C object zephyr/kernel/CMakeFiles/kernel.dir/timer.c.obj
+[160/170] Building C object zephyr/kernel/CMakeFiles/kernel.dir/mempool.c.obj
+[161/170] Linking C static library zephyr/kernel/libkernel.a
+[162/170] Building C object CMakeFiles/app.dir/src/main.c.obj
+FAILED: CMakeFiles/app.dir/src/main.c.obj 
+/usr/local/bin/ccache /opt/toolchains/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -DKERNEL -DK_HEAP_MEM_POOL_SIZE=0 -DPICOLIBC_LONG_LONG_PRINTF_SCANF -DPICO_RP2040 -D_POSIX_THREAD_SAFE_FUNCTIONS=200809L -D__LINUX_ERRNO_EXTENSIONS__ -D__PROGRAM_START -D__ZEPHYR__=1 -I/workdir/testi2/include -I/workdir/zephyrproject/zephyr/include -I/workdir/testi2/build/zephyr/include/generated -I/workdir/zephyrproject/zephyr/soc/raspberrypi/rpi_pico -I/workdir/zephyrproject/zephyr/lib/libc/picolibc/include -I/workdir/zephyrproject/zephyr/soc/raspberrypi/rpi_pico/common/. -I/workdir/zephyrproject/zephyr/soc/raspberrypi/rpi_pico/rp2040/. -I/workdir/zephyrproject/zephyr/subsys/portability/posix/c_lib_ext/getopt -I/workdir/zephyrproject/zephyr/modules/cmsis_6/. -I/workdir/zephyrproject/modules/hal/cmsis_6/CMSIS/Core/Include -I/workdir/zephyrproject/zephyr/modules/hal_rpi_pico -I/workdir/zephyrproject/modules/hal/rpi_pico/src/common/boot_picobin_headers/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/common/boot_picoboot_headers/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/common/pico_base_headers/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/common/pico_binary_info/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/common/pico_util/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/boot_bootrom_headers/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_base/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_boot_lock/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_clocks/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_irq/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_pll/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_rcp/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_resets/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_sync_spin_lock/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_sync/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_ticks/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_timer/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_watchdog/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_xosc/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/pico_bootrom/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/pico_flash/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/pico_platform_common/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/pico_platform_compiler/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/pico_platform_panic/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/pico_platform_sections/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2040/hardware_regs/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2040/hardware_structs/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2040/pico_platform/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2040/boot_stage2/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_gpio/include -isystem /workdir/zephyrproject/zephyr/lib/libc/common/include -fno-strict-aliasing -Os -imacros /workdir/testi2/build/zephyr/include/generated/zephyr/autoconf.h -fno-printf-return-value -fno-common -g -gdwarf-4 -fdiagnostics-color=always -mcpu=cortex-m0plus -mthumb -mabi=aapcs -mfp16-format=ieee -mtp=soft --sysroot=/opt/toolchains/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/arm-zephyr-eabi -imacros /workdir/zephyrproject/zephyr/include/zephyr/toolchain/zephyr_stdint.h -Wall -Wformat -Wformat-security -Wno-format-zero-length -Wdouble-promotion -Wno-pointer-sign -Wpointer-arith -Wexpansion-to-defined -Wno-unused-but-set-variable -Werror=implicit-int -fno-pic -fno-pie -fno-asynchronous-unwind-tables -ftls-model=local-exec -fno-reorder-functions --param=min-pagesize=0 -fno-defer-pop -fmacro-prefix-map=/workdir/testi2=CMAKE_SOURCE_DIR -fmacro-prefix-map=/workdir/zephyrproject/zephyr=ZEPHYR_BASE -fmacro-prefix-map=/workdir/zephyrproject=WEST_TOPDIR -ffunction-sections -fdata-sections -specs=picolibc.specs -std=c17 -MD -MT CMakeFiles/app.dir/src/main.c.obj -MF CMakeFiles/app.dir/src/main.c.obj.d -o CMakeFiles/app.dir/src/main.c.obj -c /workdir/testi2/src/main.c
+/workdir/testi2/src/main.c: In function 'main':
+/workdir/testi2/src/main.c:16:30: error: macro "DEVICE_DT_DEFINE" requires 9 arguments, but only 1 given
+   16 |         if (!device_is_ready(LCD_DEVICE)) {
+      |                              ^~~~~~~~~~
+In file included from /workdir/zephyrproject/zephyr/include/zephyr/sw_isr_table.h:18,
+                 from /workdir/zephyrproject/zephyr/include/zephyr/arch/arm/irq.h:20,
+                 from /workdir/zephyrproject/zephyr/include/zephyr/arch/arm/arch.h:24,
+                 from /workdir/zephyrproject/zephyr/include/zephyr/arch/cpu.h:19,
+                 from /workdir/zephyrproject/zephyr/include/zephyr/kernel_includes.h:36,
+                 from /workdir/zephyrproject/zephyr/include/zephyr/kernel.h:17,
+                 from /workdir/testi2/src/main.c:1:
+/workdir/zephyrproject/zephyr/include/zephyr/device.h:259:9: note: macro "DEVICE_DT_DEFINE" defined here
+  259 | #define DEVICE_DT_DEFINE(node_id, init_fn, pm, data, config, level, prio, api, \
+      |         ^~~~~~~~~~~~~~~~
+/workdir/testi2/src/main.c:10:20: error: 'DEVICE_DT_DEFINE' undeclared (first use in this function)
+   10 | #define LCD_DEVICE DEVICE_DT_DEFINE(LCD_NODE)
+      |                    ^~~~~~~~~~~~~~~~
+/workdir/testi2/src/main.c:16:30: note: in expansion of macro 'LCD_DEVICE'
+   16 |         if (!device_is_ready(LCD_DEVICE)) {
+      |                              ^~~~~~~~~~
+/workdir/testi2/src/main.c:10:20: note: each undeclared identifier is reported only once for each function it appears in
+   10 | #define LCD_DEVICE DEVICE_DT_DEFINE(LCD_NODE)
+      |                    ^~~~~~~~~~~~~~~~
+/workdir/testi2/src/main.c:16:30: note: in expansion of macro 'LCD_DEVICE'
+   16 |         if (!device_is_ready(LCD_DEVICE)) {
+      |                              ^~~~~~~~~~
+[163/170] Building C object CMakeFiles/app.dir/src/lcdapi.c.obj
+FAILED: CMakeFiles/app.dir/src/lcdapi.c.obj 
+/usr/local/bin/ccache /opt/toolchains/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -DKERNEL -DK_HEAP_MEM_POOL_SIZE=0 -DPICOLIBC_LONG_LONG_PRINTF_SCANF -DPICO_RP2040 -D_POSIX_THREAD_SAFE_FUNCTIONS=200809L -D__LINUX_ERRNO_EXTENSIONS__ -D__PROGRAM_START -D__ZEPHYR__=1 -I/workdir/testi2/include -I/workdir/zephyrproject/zephyr/include -I/workdir/testi2/build/zephyr/include/generated -I/workdir/zephyrproject/zephyr/soc/raspberrypi/rpi_pico -I/workdir/zephyrproject/zephyr/lib/libc/picolibc/include -I/workdir/zephyrproject/zephyr/soc/raspberrypi/rpi_pico/common/. -I/workdir/zephyrproject/zephyr/soc/raspberrypi/rpi_pico/rp2040/. -I/workdir/zephyrproject/zephyr/subsys/portability/posix/c_lib_ext/getopt -I/workdir/zephyrproject/zephyr/modules/cmsis_6/. -I/workdir/zephyrproject/modules/hal/cmsis_6/CMSIS/Core/Include -I/workdir/zephyrproject/zephyr/modules/hal_rpi_pico -I/workdir/zephyrproject/modules/hal/rpi_pico/src/common/boot_picobin_headers/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/common/boot_picoboot_headers/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/common/pico_base_headers/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/common/pico_binary_info/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/common/pico_util/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/boot_bootrom_headers/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_base/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_boot_lock/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_clocks/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_irq/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_pll/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_rcp/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_resets/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_sync_spin_lock/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_sync/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_ticks/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_timer/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_watchdog/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_xosc/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/pico_bootrom/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/pico_flash/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/pico_platform_common/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/pico_platform_compiler/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/pico_platform_panic/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/pico_platform_sections/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2040/hardware_regs/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2040/hardware_structs/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2040/pico_platform/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2040/boot_stage2/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_gpio/include -isystem /workdir/zephyrproject/zephyr/lib/libc/common/include -fno-strict-aliasing -Os -imacros /workdir/testi2/build/zephyr/include/generated/zephyr/autoconf.h -fno-printf-return-value -fno-common -g -gdwarf-4 -fdiagnostics-color=always -mcpu=cortex-m0plus -mthumb -mabi=aapcs -mfp16-format=ieee -mtp=soft --sysroot=/opt/toolchains/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/arm-zephyr-eabi -imacros /workdir/zephyrproject/zephyr/include/zephyr/toolchain/zephyr_stdint.h -Wall -Wformat -Wformat-security -Wno-format-zero-length -Wdouble-promotion -Wno-pointer-sign -Wpointer-arith -Wexpansion-to-defined -Wno-unused-but-set-variable -Werror=implicit-int -fno-pic -fno-pie -fno-asynchronous-unwind-tables -ftls-model=local-exec -fno-reorder-functions --param=min-pagesize=0 -fno-defer-pop -fmacro-prefix-map=/workdir/testi2=CMAKE_SOURCE_DIR -fmacro-prefix-map=/workdir/zephyrproject/zephyr=ZEPHYR_BASE -fmacro-prefix-map=/workdir/zephyrproject=WEST_TOPDIR -ffunction-sections -fdata-sections -specs=picolibc.specs -std=c17 -MD -MT CMakeFiles/app.dir/src/lcdapi.c.obj -MF CMakeFiles/app.dir/src/lcdapi.c.obj.d -o CMakeFiles/app.dir/src/lcdapi.c.obj -c /workdir/testi2/src/lcdapi.c
+/workdir/testi2/src/lcdapi.c: In function 'lcd_on_imp':
+/workdir/testi2/src/lcdapi.c:23:39: error: passing argument 2 of 'i2c_write_dt' makes pointer from integer without a cast [-Wint-conversion]
+   23 |     int ret = i2c_write_dt(&conf->lcd,0x08,1);
+      |                                       ^~~~
+      |                                       |
+      |                                       int
+In file included from /workdir/testi2/src/lcdapi.c:3:
+/workdir/zephyrproject/zephyr/include/zephyr/drivers/i2c.h:1541:47: note: expected 'const uint8_t *' {aka 'const unsigned char *'} but argument is of type 'int'
+ 1541 |                                const uint8_t *buf, uint32_t num_bytes)
+      |                                ~~~~~~~~~~~~~~~^~~
+/workdir/testi2/src/lcdapi.c: At top level:
+/workdir/testi2/src/lcdapi.c:50:21: error: variable 'apis' has initializer but incomplete type
+   50 | static const struct led_apis apis = {
+      |                     ^~~~~~~~
+/workdir/testi2/src/lcdapi.c:51:6: error: 'const struct led_apis' has no member named 'on'
+   51 |     .on = lcd_on_imp,
+      |      ^~
+/workdir/testi2/src/lcdapi.c:51:11: warning: excess elements in struct initializer
+   51 |     .on = lcd_on_imp,
+      |           ^~~~~~~~~~
+/workdir/testi2/src/lcdapi.c:51:11: note: (near initialization for 'apis')
+/workdir/testi2/src/lcdapi.c:52:6: error: 'const struct led_apis' has no member named 'off'
+   52 |     .off = lcd_off_imp,
+      |      ^~~
+/workdir/testi2/src/lcdapi.c:52:12: warning: excess elements in struct initializer
+   52 |     .off = lcd_off_imp,
+      |            ^~~~~~~~~~~
+/workdir/testi2/src/lcdapi.c:52:12: note: (near initialization for 'apis')
+/workdir/testi2/src/lcdapi.c:55:1: error: expected ',' or ';' before 'static'
+   55 | static int lcd_init(const struct device *dev){
+      | ^~~~~~
+/workdir/testi2/src/lcdapi.c:79:6: error: 'const struct lcd_config' has no member named 'i2c'
+   79 |     .i2c = I2C_DT_SPEC_GET(LCD_NODE),
+      |      ^~~
+In file included from /workdir/zephyrproject/zephyr/include/zephyr/toolchain/gcc.h:98,
+                 from /workdir/zephyrproject/zephyr/include/zephyr/toolchain.h:65,
+                 from /workdir/zephyrproject/zephyr/include/zephyr/kernel_includes.h:23,
+                 from /workdir/zephyrproject/zephyr/include/zephyr/kernel.h:17,
+                 from /workdir/testi2/src/lcdapi.c:1:
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util.h:89:78: error: pasting ")" and "_90" does not give a valid preprocessing token
+   89 | #define ZERO_OR_COMPILE_ERROR(cond) ((int)sizeof(char[1 - (2 * !(cond))]) - 1)
+      |                                                                              ^
+/workdir/zephyrproject/zephyr/include/zephyr/toolchain/common.h:169:26: note: in definition of macro '_DO_CONCAT'
+  169 | #define _DO_CONCAT(x, y) x ## y
+      |                          ^
+/workdir/zephyrproject/zephyr/include/zephyr/device.h:1234:9: note: in expansion of macro '_CONCAT'
+ 1234 |         _CONCAT(INIT_LEVEL_ORD(level), _##prio)
+      |         ^~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:69:53: note: in expansion of macro '__DEBRACKET'
+   69 | #define __GET_ARG2_DEBRACKET(ignore_this, val, ...) __DEBRACKET val
+      |                                                     ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:64:9: note: in expansion of macro '__GET_ARG2_DEBRACKET'
+   64 |         __GET_ARG2_DEBRACKET(one_or_two_args _if_code, _else_code)
+      |         ^~~~~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:59:9: note: in expansion of macro '__COND_CODE'
+   59 |         __COND_CODE(_XXXX##_flag, _if_1_code, _else_code)
+      |         ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:93:9: note: in expansion of macro 'Z_COND_CODE_1'
+   93 |         Z_COND_CODE_1(flag0, (__DEBRACKET value0), (Z_COND_CASE_1_N_10(__VA_ARGS__)))
+      |         ^~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:69:53: note: in expansion of macro '__DEBRACKET'
+   69 | #define __GET_ARG2_DEBRACKET(ignore_this, val, ...) __DEBRACKET val
+      |                                                     ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:64:9: note: in expansion of macro '__GET_ARG2_DEBRACKET'
+   64 |         __GET_ARG2_DEBRACKET(one_or_two_args _if_code, _else_code)
+      |         ^~~~~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:59:9: note: in expansion of macro '__COND_CODE'
+   59 |         __COND_CODE(_XXXX##_flag, _if_1_code, _else_code)
+      |         ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:91:9: note: in expansion of macro 'Z_COND_CODE_1'
+   91 |         Z_COND_CODE_1(flag0, (__DEBRACKET value0), (Z_COND_CASE_1_N_8(__VA_ARGS__)))
+      |         ^~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:69:53: note: in expansion of macro '__DEBRACKET'
+   69 | #define __GET_ARG2_DEBRACKET(ignore_this, val, ...) __DEBRACKET val
+      |                                                     ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:64:9: note: in expansion of macro '__GET_ARG2_DEBRACKET'
+   64 |         __GET_ARG2_DEBRACKET(one_or_two_args _if_code, _else_code)
+      |         ^~~~~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:59:9: note: in expansion of macro '__COND_CODE'
+   59 |         __COND_CODE(_XXXX##_flag, _if_1_code, _else_code)
+      |         ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:89:9: note: in expansion of macro 'Z_COND_CODE_1'
+   89 |         Z_COND_CODE_1(flag0, (__DEBRACKET value0), (Z_COND_CASE_1_N_6(__VA_ARGS__)))
+      |         ^~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:69:53: note: in expansion of macro '__DEBRACKET'
+   69 | #define __GET_ARG2_DEBRACKET(ignore_this, val, ...) __DEBRACKET val
+      |                                                     ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:64:9: note: in expansion of macro '__GET_ARG2_DEBRACKET'
+   64 |         __GET_ARG2_DEBRACKET(one_or_two_args _if_code, _else_code)
+      |         ^~~~~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:59:9: note: in expansion of macro '__COND_CODE'
+   59 |         __COND_CODE(_XXXX##_flag, _if_1_code, _else_code)
+      |         ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:87:9: note: in expansion of macro 'Z_COND_CODE_1'
+   87 |         Z_COND_CODE_1(flag0, (__DEBRACKET value0), (Z_COND_CASE_1_N_4(__VA_ARGS__)))
+      |         ^~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:69:53: note: in expansion of macro '__DEBRACKET'
+   69 | #define __GET_ARG2_DEBRACKET(ignore_this, val, ...) __DEBRACKET val
+      |                                                     ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:64:9: note: in expansion of macro '__GET_ARG2_DEBRACKET'
+   64 |         __GET_ARG2_DEBRACKET(one_or_two_args _if_code, _else_code)
+      |         ^~~~~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:59:9: note: in expansion of macro '__COND_CODE'
+   59 |         __COND_CODE(_XXXX##_flag, _if_1_code, _else_code)
+      |         ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:85:9: note: in expansion of macro 'Z_COND_CODE_1'
+   85 |         Z_COND_CODE_1(flag0, (__DEBRACKET value0), (Z_COND_CASE_1_N_2(__VA_ARGS__)))
+      |         ^~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:69:53: note: in expansion of macro '__DEBRACKET'
+   69 | #define __GET_ARG2_DEBRACKET(ignore_this, val, ...) __DEBRACKET val
+      |                                                     ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:64:9: note: in expansion of macro '__GET_ARG2_DEBRACKET'
+   64 |         __GET_ARG2_DEBRACKET(one_or_two_args _if_code, _else_code)
+      |         ^~~~~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:59:9: note: in expansion of macro '__COND_CODE'
+   59 |         __COND_CODE(_XXXX##_flag, _if_1_code, _else_code)
+      |         ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:83:9: note: in expansion of macro 'Z_COND_CODE_1'
+   83 |         Z_COND_CODE_1(flag0, (__DEBRACKET value0), (__DEBRACKET _default))
+      |         ^~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:83:53: note: in expansion of macro '__DEBRACKET'
+   83 |         Z_COND_CODE_1(flag0, (__DEBRACKET value0), (__DEBRACKET _default))
+      |                                                     ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:85:53: note: in expansion of macro 'Z_COND_CASE_1_N_2'
+   85 |         Z_COND_CODE_1(flag0, (__DEBRACKET value0), (Z_COND_CASE_1_N_2(__VA_ARGS__)))
+      |                                                     ^~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:87:53: note: in expansion of macro 'Z_COND_CASE_1_N_4'
+   87 |         Z_COND_CODE_1(flag0, (__DEBRACKET value0), (Z_COND_CASE_1_N_4(__VA_ARGS__)))
+      |                                                     ^~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:89:53: note: in expansion of macro 'Z_COND_CASE_1_N_6'
+   89 |         Z_COND_CODE_1(flag0, (__DEBRACKET value0), (Z_COND_CASE_1_N_6(__VA_ARGS__)))
+      |                                                     ^~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:91:53: note: in expansion of macro 'Z_COND_CASE_1_N_8'
+   91 |         Z_COND_CODE_1(flag0, (__DEBRACKET value0), (Z_COND_CASE_1_N_8(__VA_ARGS__)))
+      |                                                     ^~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:93:53: note: in expansion of macro 'Z_COND_CASE_1_N_10'
+   93 |         Z_COND_CODE_1(flag0, (__DEBRACKET value0), (Z_COND_CASE_1_N_10(__VA_ARGS__)))
+      |                                                     ^~~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:146:36: note: in expansion of macro 'Z_COND_CASE_1_N_12'
+  146 | #define UTIL_PRIMITIVE_CAT(a, ...) a##__VA_ARGS__
+      |                                    ^
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:76:9: note: in expansion of macro 'Z_COND_CASE_1_CAT_N'
+   76 |         Z_COND_CASE_1_CAT_N(NUM_VA_ARGS_LESS_1(__VA_ARGS__), __VA_ARGS__)
+      |         ^~~~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_macro.h:251:9: note: in expansion of macro 'Z_COND_CASE_1'
+  251 |         Z_COND_CASE_1(__VA_ARGS__)
+      |         ^~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/init.h:126:9: note: in expansion of macro 'COND_CASE_1'
+  126 |         COND_CASE_1(Z_INIT_EARLY_##level, (Z_INIT_ORD_EARLY),                  \
+      |         ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/init.h:132:22: note: in expansion of macro 'ZERO_OR_COMPILE_ERROR'
+  132 |                     (ZERO_OR_COMPILE_ERROR(0)))
+      |                      ^~~~~~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/device.h:1234:17: note: in expansion of macro 'INIT_LEVEL_ORD'
+ 1234 |         _CONCAT(INIT_LEVEL_ORD(level), _##prio)
+      |                 ^~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/device.h:1261:17: note: in expansion of macro 'Z_DEVICE_SECTION_NAME'
+ 1261 |                 Z_DEVICE_SECTION_NAME(level, prio), DEVICE_NAME_GET(dev_id)) =                     \
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/device.h:1328:9: note: in expansion of macro 'Z_DEVICE_BASE_DEFINE'
+ 1328 |         Z_DEVICE_BASE_DEFINE(node_id, dev_id, name, init_fn, deinit_fn, flags,  \
+      |         ^~~~~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/device.h:246:9: note: in expansion of macro 'Z_DEVICE_DEFINE'
+  246 |         Z_DEVICE_DEFINE(node_id, Z_DEVICE_DT_DEV_ID(node_id),                  \
+      |         ^~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/device.h:261:9: note: in expansion of macro 'DEVICE_DT_DEINIT_DEFINE'
+  261 |         DEVICE_DT_DEINIT_DEFINE(node_id, init_fn, NULL, pm, data, config,      \
+      |         ^~~~~~~~~~~~~~~~~~~~~~~
+/workdir/testi2/src/lcdapi.c:84:1: note: in expansion of macro 'DEVICE_DT_DEFINE'
+   84 | DEVICE_DT_DEFINE(
+      | ^~~~~~~~~~~~~~~~
+In file included from /workdir/zephyrproject/zephyr/include/zephyr/sw_isr_table.h:18,
+                 from /workdir/zephyrproject/zephyr/include/zephyr/arch/arm/irq.h:20,
+                 from /workdir/zephyrproject/zephyr/include/zephyr/arch/arm/arch.h:24,
+                 from /workdir/zephyrproject/zephyr/include/zephyr/arch/cpu.h:19,
+                 from /workdir/zephyrproject/zephyr/include/zephyr/kernel_includes.h:36:
+/workdir/testi2/src/lcdapi.c:86:5: error: 'lcd_init' undeclared here (not in a function); did you mean 'lcd_on'?
+   86 |     lcd_init,
+      |     ^~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/device.h:1177:26: note: in definition of macro 'Z_DEVICE_OPS'
+ 1177 |                 .init = (init_fn_),                                            \
+      |                          ^~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/device.h:1262:17: note: in expansion of macro 'Z_DEVICE_INIT'
+ 1262 |                 Z_DEVICE_INIT(name, init_fn, deinit_fn, flags, pm, data, config, api, state, deps, \
+      |                 ^~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/device.h:1328:9: note: in expansion of macro 'Z_DEVICE_BASE_DEFINE'
+ 1328 |         Z_DEVICE_BASE_DEFINE(node_id, dev_id, name, init_fn, deinit_fn, flags,  \
+      |         ^~~~~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/device.h:246:9: note: in expansion of macro 'Z_DEVICE_DEFINE'
+  246 |         Z_DEVICE_DEFINE(node_id, Z_DEVICE_DT_DEV_ID(node_id),                  \
+      |         ^~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/device.h:261:9: note: in expansion of macro 'DEVICE_DT_DEINIT_DEFINE'
+  261 |         DEVICE_DT_DEINIT_DEFINE(node_id, init_fn, NULL, pm, data, config,      \
+      |         ^~~~~~~~~~~~~~~~~~~~~~~
+/workdir/testi2/src/lcdapi.c:84:1: note: in expansion of macro 'DEVICE_DT_DEFINE'
+   84 | DEVICE_DT_DEFINE(
+      | ^~~~~~~~~~~~~~~~
+In file included from /workdir/zephyrproject/zephyr/include/zephyr/sys/util_macro.h:34,
+                 from /workdir/zephyrproject/zephyr/include/zephyr/sys/util.h:17,
+                 from /workdir/zephyrproject/zephyr/include/zephyr/sys/atomic.h:24,
+                 from /workdir/zephyrproject/zephyr/include/zephyr/kernel_includes.h:25:
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util.h:89:39: error: expected identifier or '(' before 'int'
+   89 | #define ZERO_OR_COMPILE_ERROR(cond) ((int)sizeof(char[1 - (2 * !(cond))]) - 1)
+      |                                       ^~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:72:26: note: in definition of macro '__DEBRACKET'
+   72 | #define __DEBRACKET(...) __VA_ARGS__
+      |                          ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:64:9: note: in expansion of macro '__GET_ARG2_DEBRACKET'
+   64 |         __GET_ARG2_DEBRACKET(one_or_two_args _if_code, _else_code)
+      |         ^~~~~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:59:9: note: in expansion of macro '__COND_CODE'
+   59 |         __COND_CODE(_XXXX##_flag, _if_1_code, _else_code)
+      |         ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:87:9: note: in expansion of macro 'Z_COND_CODE_1'
+   87 |         Z_COND_CODE_1(flag0, (__DEBRACKET value0), (Z_COND_CASE_1_N_4(__VA_ARGS__)))
+      |         ^~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:69:53: note: in expansion of macro '__DEBRACKET'
+   69 | #define __GET_ARG2_DEBRACKET(ignore_this, val, ...) __DEBRACKET val
+      |                                                     ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:64:9: note: in expansion of macro '__GET_ARG2_DEBRACKET'
+   64 |         __GET_ARG2_DEBRACKET(one_or_two_args _if_code, _else_code)
+      |         ^~~~~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:59:9: note: in expansion of macro '__COND_CODE'
+   59 |         __COND_CODE(_XXXX##_flag, _if_1_code, _else_code)
+      |         ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:85:9: note: in expansion of macro 'Z_COND_CODE_1'
+   85 |         Z_COND_CODE_1(flag0, (__DEBRACKET value0), (Z_COND_CASE_1_N_2(__VA_ARGS__)))
+      |         ^~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:69:53: note: in expansion of macro '__DEBRACKET'
+   69 | #define __GET_ARG2_DEBRACKET(ignore_this, val, ...) __DEBRACKET val
+      |                                                     ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:64:9: note: in expansion of macro '__GET_ARG2_DEBRACKET'
+   64 |         __GET_ARG2_DEBRACKET(one_or_two_args _if_code, _else_code)
+      |         ^~~~~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:59:9: note: in expansion of macro '__COND_CODE'
+   59 |         __COND_CODE(_XXXX##_flag, _if_1_code, _else_code)
+      |         ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:83:9: note: in expansion of macro 'Z_COND_CODE_1'
+   83 |         Z_COND_CODE_1(flag0, (__DEBRACKET value0), (__DEBRACKET _default))
+      |         ^~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:83:53: note: in expansion of macro '__DEBRACKET'
+   83 |         Z_COND_CODE_1(flag0, (__DEBRACKET value0), (__DEBRACKET _default))
+      |                                                     ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:85:53: note: in expansion of macro 'Z_COND_CASE_1_N_2'
+   85 |         Z_COND_CODE_1(flag0, (__DEBRACKET value0), (Z_COND_CASE_1_N_2(__VA_ARGS__)))
+      |                                                     ^~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:87:53: note: in expansion of macro 'Z_COND_CASE_1_N_4'
+   87 |         Z_COND_CODE_1(flag0, (__DEBRACKET value0), (Z_COND_CASE_1_N_4(__VA_ARGS__)))
+      |                                                     ^~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:146:36: note: in expansion of macro 'Z_COND_CASE_1_N_6'
+  146 | #define UTIL_PRIMITIVE_CAT(a, ...) a##__VA_ARGS__
+      |                                    ^
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:76:9: note: in expansion of macro 'Z_COND_CASE_1_CAT_N'
+   76 |         Z_COND_CASE_1_CAT_N(NUM_VA_ARGS_LESS_1(__VA_ARGS__), __VA_ARGS__)
+      |         ^~~~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_macro.h:251:9: note: in expansion of macro 'Z_COND_CASE_1'
+  251 |         Z_COND_CASE_1(__VA_ARGS__)
+      |         ^~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/device.h:1271:9: note: in expansion of macro 'COND_CASE_1'
+ 1271 |         COND_CASE_1(Z_INIT_PRE_KERNEL_1_##level, (),                           \
+      |         ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/device.h:1274:22: note: in expansion of macro 'ZERO_OR_COMPILE_ERROR'
+ 1274 |                     (ZERO_OR_COMPILE_ERROR(0)))
+      |                      ^~~~~~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/device.h:1286:9: note: in expansion of macro 'Z_DEVICE_CHECK_INIT_LEVEL'
+ 1286 |         Z_DEVICE_CHECK_INIT_LEVEL(level)                                                           \
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/device.h:1332:9: note: in expansion of macro 'Z_DEVICE_INIT_ENTRY_DEFINE'
+ 1332 |         Z_DEVICE_INIT_ENTRY_DEFINE(node_id, dev_id, level, prio);               \
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/device.h:246:9: note: in expansion of macro 'Z_DEVICE_DEFINE'
+  246 |         Z_DEVICE_DEFINE(node_id, Z_DEVICE_DT_DEV_ID(node_id),                  \
+      |         ^~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/device.h:261:9: note: in expansion of macro 'DEVICE_DT_DEINIT_DEFINE'
+  261 |         DEVICE_DT_DEINIT_DEFINE(node_id, init_fn, NULL, pm, data, config,      \
+      |         ^~~~~~~~~~~~~~~~~~~~~~~
+/workdir/testi2/src/lcdapi.c:84:1: note: in expansion of macro 'DEVICE_DT_DEFINE'
+   84 | DEVICE_DT_DEFINE(
+      | ^~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util.h:89:43: error: expected ')' before 'sizeof'
+   89 | #define ZERO_OR_COMPILE_ERROR(cond) ((int)sizeof(char[1 - (2 * !(cond))]) - 1)
+      |                                           ^~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:72:26: note: in definition of macro '__DEBRACKET'
+   72 | #define __DEBRACKET(...) __VA_ARGS__
+      |                          ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:64:9: note: in expansion of macro '__GET_ARG2_DEBRACKET'
+   64 |         __GET_ARG2_DEBRACKET(one_or_two_args _if_code, _else_code)
+      |         ^~~~~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:59:9: note: in expansion of macro '__COND_CODE'
+   59 |         __COND_CODE(_XXXX##_flag, _if_1_code, _else_code)
+      |         ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:87:9: note: in expansion of macro 'Z_COND_CODE_1'
+   87 |         Z_COND_CODE_1(flag0, (__DEBRACKET value0), (Z_COND_CASE_1_N_4(__VA_ARGS__)))
+      |         ^~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:69:53: note: in expansion of macro '__DEBRACKET'
+   69 | #define __GET_ARG2_DEBRACKET(ignore_this, val, ...) __DEBRACKET val
+      |                                                     ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:64:9: note: in expansion of macro '__GET_ARG2_DEBRACKET'
+   64 |         __GET_ARG2_DEBRACKET(one_or_two_args _if_code, _else_code)
+      |         ^~~~~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:59:9: note: in expansion of macro '__COND_CODE'
+   59 |         __COND_CODE(_XXXX##_flag, _if_1_code, _else_code)
+      |         ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:85:9: note: in expansion of macro 'Z_COND_CODE_1'
+   85 |         Z_COND_CODE_1(flag0, (__DEBRACKET value0), (Z_COND_CASE_1_N_2(__VA_ARGS__)))
+      |         ^~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:69:53: note: in expansion of macro '__DEBRACKET'
+   69 | #define __GET_ARG2_DEBRACKET(ignore_this, val, ...) __DEBRACKET val
+      |                                                     ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:64:9: note: in expansion of macro '__GET_ARG2_DEBRACKET'
+   64 |         __GET_ARG2_DEBRACKET(one_or_two_args _if_code, _else_code)
+      |         ^~~~~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:59:9: note: in expansion of macro '__COND_CODE'
+   59 |         __COND_CODE(_XXXX##_flag, _if_1_code, _else_code)
+      |         ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:83:9: note: in expansion of macro 'Z_COND_CODE_1'
+   83 |         Z_COND_CODE_1(flag0, (__DEBRACKET value0), (__DEBRACKET _default))
+      |         ^~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:83:53: note: in expansion of macro '__DEBRACKET'
+   83 |         Z_COND_CODE_1(flag0, (__DEBRACKET value0), (__DEBRACKET _default))
+      |                                                     ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:85:53: note: in expansion of macro 'Z_COND_CASE_1_N_2'
+   85 |         Z_COND_CODE_1(flag0, (__DEBRACKET value0), (Z_COND_CASE_1_N_2(__VA_ARGS__)))
+      |                                                     ^~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:87:53: note: in expansion of macro 'Z_COND_CASE_1_N_4'
+   87 |         Z_COND_CODE_1(flag0, (__DEBRACKET value0), (Z_COND_CASE_1_N_4(__VA_ARGS__)))
+      |                                                     ^~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:146:36: note: in expansion of macro 'Z_COND_CASE_1_N_6'
+  146 | #define UTIL_PRIMITIVE_CAT(a, ...) a##__VA_ARGS__
+      |                                    ^
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:76:9: note: in expansion of macro 'Z_COND_CASE_1_CAT_N'
+   76 |         Z_COND_CASE_1_CAT_N(NUM_VA_ARGS_LESS_1(__VA_ARGS__), __VA_ARGS__)
+      |         ^~~~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_macro.h:251:9: note: in expansion of macro 'Z_COND_CASE_1'
+  251 |         Z_COND_CASE_1(__VA_ARGS__)
+      |         ^~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/device.h:1271:9: note: in expansion of macro 'COND_CASE_1'
+ 1271 |         COND_CASE_1(Z_INIT_PRE_KERNEL_1_##level, (),                           \
+      |         ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/device.h:1274:22: note: in expansion of macro 'ZERO_OR_COMPILE_ERROR'
+ 1274 |                     (ZERO_OR_COMPILE_ERROR(0)))
+      |                      ^~~~~~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/device.h:1286:9: note: in expansion of macro 'Z_DEVICE_CHECK_INIT_LEVEL'
+ 1286 |         Z_DEVICE_CHECK_INIT_LEVEL(level)                                                           \
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/device.h:1332:9: note: in expansion of macro 'Z_DEVICE_INIT_ENTRY_DEFINE'
+ 1332 |         Z_DEVICE_INIT_ENTRY_DEFINE(node_id, dev_id, level, prio);               \
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/device.h:246:9: note: in expansion of macro 'Z_DEVICE_DEFINE'
+  246 |         Z_DEVICE_DEFINE(node_id, Z_DEVICE_DT_DEV_ID(node_id),                  \
+      |         ^~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/device.h:261:9: note: in expansion of macro 'DEVICE_DT_DEINIT_DEFINE'
+  261 |         DEVICE_DT_DEINIT_DEFINE(node_id, init_fn, NULL, pm, data, config,      \
+      |         ^~~~~~~~~~~~~~~~~~~~~~~
+/workdir/testi2/src/lcdapi.c:84:1: note: in expansion of macro 'DEVICE_DT_DEFINE'
+   84 | DEVICE_DT_DEFINE(
+      | ^~~~~~~~~~~~~~~~
+/workdir/testi2/src/lcdapi.c: In function 'on':
+/workdir/testi2/src/lcdapi.c:97:15: error: invalid use of undefined type 'const struct lcd_api'
+   97 |     return api->on(dev);
+      |               ^~
+/workdir/testi2/src/lcdapi.c: In function 'off':
+/workdir/testi2/src/lcdapi.c:102:15: error: invalid use of undefined type 'const struct lcd_api'
+  102 |     return api->off(dev);
+      |               ^~
+/workdir/testi2/src/lcdapi.c: At top level:
+/workdir/testi2/src/lcdapi.c:50:30: error: storage size of 'apis' isn't known
+   50 | static const struct led_apis apis = {
+      |                              ^~~~
+/workdir/testi2/src/lcdapi.c: In function 'on':
+/workdir/testi2/src/lcdapi.c:98:1: warning: control reaches end of non-void function [-Wreturn-type]
+   98 | }
+      | ^
+/workdir/testi2/src/lcdapi.c: In function 'off':
+/workdir/testi2/src/lcdapi.c:103:1: warning: control reaches end of non-void function [-Wreturn-type]
+  103 | }
+      | ^
+ninja: build stopped: subcommand failed.
+-- west build: making build dir /workdir/testi2/build pristine
+-- west build: generating a build system
+-- Application: /workdir/testi2
+-- CMake version: 3.28.3
+-- Found Python3: /opt/python/venv/bin/python3 (found suitable version "3.12.3", minimum required is "3.12") found components: Interpreter 
+-- Cache files will be written to: /root/.cache/zephyr
+-- Zephyr version: 4.4.99 (/workdir/zephyrproject/zephyr)
+-- Found west (found suitable version "1.5.0", minimum required is "0.14.0")
+-- Board: rpi_pico, qualifiers: rp2040
+-- Found host-tools: zephyr 1.0.1 (/opt/toolchains/zephyr-sdk-1.0.1)
+-- Found toolchain: zephyr 1.0.1 (/opt/toolchains/zephyr-sdk-1.0.1)
+-- Found Dtc: /opt/toolchains/zephyr-sdk-1.0.1/hosttools/sysroots/x86_64-pokysdk-linux/usr/bin/dtc (found suitable version "1.7.0", minimum required is "1.4.6") 
+-- Found BOARD.dts: /workdir/zephyrproject/zephyr/boards/raspberrypi/rpi_pico/rpi_pico.dts
+-- Found devicetree overlay: /workdir/testi2/boards/rpi_pico.overlay
+-- Generated zephyr.dts: /workdir/testi2/build/zephyr/zephyr.dts
+-- Generated pickled edt: /workdir/testi2/build/zephyr/edt.pickle
+-- Generated devicetree_generated.h: /workdir/testi2/build/zephyr/include/generated/zephyr/devicetree_generated.h
+Parsing /workdir/zephyrproject/zephyr/Kconfig
+Loaded configuration '/workdir/zephyrproject/zephyr/boards/raspberrypi/rpi_pico/rpi_pico_defconfig'
+Merged configuration '/workdir/testi2/prj.conf'
+Configuration saved to '/workdir/testi2/build/zephyr/.config'
+Kconfig header saved to '/workdir/testi2/build/zephyr/include/generated/zephyr/autoconf.h'
+-- Found Ccache: /usr/local/bin/ccache (found suitable version "4.13.2", minimum required is "4.12") 
+-- Found GnuLd: /opt/toolchains/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/arm-zephyr-eabi/bin/ld.bfd (found version "2.43.1") 
+-- The C compiler identification is GNU 14.3.0
+-- The CXX compiler identification is GNU 14.3.0
+-- The ASM compiler identification is GNU
+-- Found assembler: /opt/toolchains/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc
+-- Using ccache: /usr/local/bin/ccache
+-- Found gen_kobject_list: /workdir/zephyrproject/zephyr/scripts/build/gen_kobject_list.py
+-- Configuring done (5.7s)
+-- Generating done (0.1s)
+-- Build files have been written to: /workdir/testi2/build
+-- west build: building application
+[1/170] Preparing syscall dependency handling
+
+[2/170] Creating directories for 'second_stage_bootloader'
+[3/170] No download step for 'second_stage_bootloader'
+[4/170] No update step for 'second_stage_bootloader'
+[5/170] Generating misc/generated/syscalls_subdirs.trigger
+[6/170] No patch step for 'second_stage_bootloader'
+[7/170] Generating include/generated/zephyr/version.h
+-- Zephyr version: 4.4.99 (/workdir/zephyrproject/zephyr), build: v4.4.0-10213-gca0da250b5b1
+[8/170] Performing configure step for 'second_stage_bootloader'
+-- The C compiler identification is GNU 14.3.0
+-- The CXX compiler identification is GNU 14.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /opt/toolchains/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /opt/toolchains/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- The ASM compiler identification is GNU
+-- Found assembler: /opt/toolchains/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc
+-- Configuring done (0.3s)
+-- Generating done (0.0s)
+-- Build files have been written to: /workdir/testi2/build/bootloader
+[9/170] Performing build step for 'second_stage_bootloader'
+[1/2] Building ASM object CMakeFiles/boot_stage2.dir/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2040/boot_stage2/boot2_w25q080.S.obj
+[2/2] Linking ASM executable boot_stage2
+[10/170] No install step for 'second_stage_bootloader'
+[11/170] Completed 'second_stage_bootloader'
+[12/170] Generating misc/generated/syscalls.json, misc/generated/struct_tags.json
+[13/170] Generating include/generated/device-api-sections.ld, include/generated/device-api-sections.cmake
+[14/170] Generating include/generated/zephyr/syscall_dispatch.c, include/generated/zephyr/syscall_exports_llext.c, syscall_weakdefs_llext.c, include/generated/zephyr/syscall_list.h
+[15/170] Generating include/generated/zephyr/driver-validation.h
+[16/170] Generating include/generated/zephyr/kobj-types-enum.h, include/generated/zephyr/otype-to-str.h, include/generated/zephyr/otype-to-size.h
+[17/170] Building C object zephyr/lib/heap/CMakeFiles/heap_constants.dir/heap_constants.c.obj
+[18/170] Generating ../../include/generated/zephyr/heap_constants.h
+[19/170] Building C object zephyr/CMakeFiles/offsets.dir/arch/arm/core/offsets/offsets.c.obj
+[20/170] Generating include/generated/zephyr/offsets.h
+[21/170] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/dec.c.obj
+[22/170] Building C object zephyr/CMakeFiles/zephyr.dir/lib/heap/heap.c.obj
+[23/170] Building C object zephyr/CMakeFiles/zephyr.dir/lib/libc/validate_libc.c.obj
+[24/170] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf_packaged.c.obj
+[25/170] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf_complete.c.obj
+[26/170] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/assert.c.obj
+[27/170] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/boot_banner.c.obj
+[28/170] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/clock.c.obj
+[29/170] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/printk.c.obj
+[30/170] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/hex.c.obj
+[31/170] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/mpsc_pbuf.c.obj
+[32/170] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/atomic_c.c.obj
+[33/170] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/set.c.obj
+[34/170] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/rb.c.obj
+[35/170] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/timeutil.c.obj
+[36/170] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/bitmask.c.obj
+[37/170] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/ring_buffer.c.obj
+[38/170] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/last_section_id.c.obj
+[39/170] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/bitarray.c.obj
+[40/170] Building C object zephyr/CMakeFiles/zephyr.dir/misc/generated/configs.c.obj
+[41/170] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/getopt/getopt.c.obj
+[42/170] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/getopt/getopt_common.c.obj
+[43/170] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/logging/log_cache.c.obj
+[44/170] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/logging/log_core.c.obj
+[45/170] Building C object zephyr/CMakeFiles/zephyr.dir/kernel/sys/sem.c.obj
+[46/170] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/tracing/tracing_none.c.obj
+[47/170] Building C object zephyr/arch/common/CMakeFiles/arch__common.dir/sw_isr_common.c.obj
+[48/170] Building C object zephyr/CMakeFiles/zephyr.dir/soc/raspberrypi/rpi_pico/common/soc.c.obj
+[49/170] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/logging/log_mgmt.c.obj
+[50/170] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/logging/log_msg.c.obj
+[51/170] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/logging/log_output.c.obj
+[52/170] Building C object zephyr/CMakeFiles/zephyr.dir/kernel/sys/thread_entry.c.obj
+[53/170] Building C object zephyr/arch/common/CMakeFiles/arch__common.dir/init.c.obj
+[54/170] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/logging/backends/log_backend_uart.c.obj
+[55/170] Building C object zephyr/arch/common/CMakeFiles/arch__common.dir/instr_mem.c.obj
+[56/170] Building C object zephyr/arch/common/CMakeFiles/arch__common.dir/xip.c.obj
+[57/170] Building C object zephyr/arch/common/CMakeFiles/isr_tables.dir/isr_tables.c.obj
+[58/170] Building C object zephyr/arch/arch/arm/core/CMakeFiles/arch__arm__core.dir/nmi.c.obj
+[59/170] Building C object zephyr/arch/arch/arm/core/CMakeFiles/arch__arm__core.dir/fatal.c.obj
+[60/170] Building C object zephyr/arch/arch/arm/core/CMakeFiles/arch__arm__core.dir/tls.c.obj
+[61/170] Building ASM object zephyr/arch/arch/arm/core/CMakeFiles/arch__arm__core.dir/nmi_on_reset.S.obj
+[62/170] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/fault.c.obj
+[63/170] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/fpu.c.obj
+[64/170] Building ASM object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/fault_s.S.obj
+[65/170] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/scb.c.obj
+[66/170] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/irq_manage.c.obj
+[67/170] Linking C static library zephyr/arch/common/libisr_tables.a
+[68/170] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/thread.c.obj
+[69/170] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/exc_exit.c.obj
+[70/170] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/cpu_idle.c.obj
+[71/170] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/prep_c.c.obj
+[72/170] Linking C static library zephyr/arch/arch/arm/core/libarch__arm__core.a
+[73/170] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/thread_abort.c.obj
+[74/170] Linking C static library zephyr/libzephyr.a
+[75/170] Linking C static library zephyr/arch/common/libarch__common.a
+[76/170] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/isr_wrapper.c.obj
+[77/170] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/assert.c.obj
+[78/170] Building ASM object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/__aeabi_read_tp.S.obj
+[79/170] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/irq_init.c.obj
+[80/170] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/cbprintf.c.obj
+[81/170] Building ASM object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/vector_table.S.obj
+[82/170] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/exit.c.obj
+[83/170] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/errno_wrap.c.obj
+[84/170] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/chk_fail.c.obj
+[85/170] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/stdlib/abort.c.obj
+[86/170] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/time/time.c.obj
+[87/170] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/locks.c.obj
+[88/170] Building C object zephyr/subsys/portability/posix/c_lib_ext/CMakeFiles/subsys__portability__posix__c_lib_ext.dir/fnmatch.c.obj
+[89/170] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/errno/errno.c.obj
+[90/170] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/stdio.c.obj
+[91/170] Generating linker_zephyr_pre0.cmd
+[92/170] Building C object zephyr/subsys/portability/posix/c_lib_ext/CMakeFiles/subsys__portability__posix__c_lib_ext.dir/getopt_shim.c.obj
+[93/170] Building ASM object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/svc.S.obj
+[94/170] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/stdlib/malloc.c.obj
+[95/170] Building C object zephyr/drivers/clock_control/CMakeFiles/drivers__clock_control.dir/clock_control_rpi_pico.c.obj
+[96/170] Building C object zephyr/subsys/portability/posix/c_lib_ext/CMakeFiles/subsys__portability__posix__c_lib_ext.dir/getentropy.c.obj
+[97/170] Building C object zephyr/drivers/console/CMakeFiles/drivers__console.dir/uart_console.c.obj
+[98/170] Building C object zephyr/CMakeFiles/zephyr_pre0.dir/misc/empty_file.c.obj
+[99/170] Building C object zephyr/drivers/gpio/CMakeFiles/drivers__gpio.dir/gpio_rpi_pico.c.obj
+[100/170] Building C object zephyr/drivers/i2c/CMakeFiles/drivers__i2c.dir/i2c_common.c.obj
+[101/170] Building C object zephyr/drivers/pinctrl/CMakeFiles/drivers__pinctrl.dir/common.c.obj
+[102/170] Building ASM object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/reset.S.obj
+[103/170] Building C object zephyr/drivers/i2c/CMakeFiles/drivers__i2c.dir/i2c_dw.c.obj
+[104/170] Building ASM object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/swap_helper.S.obj
+[105/170] Linking C static library zephyr/drivers/clock_control/libdrivers__clock_control.a
+[106/170] Linking C static library zephyr/subsys/portability/posix/c_lib_ext/libsubsys__portability__posix__c_lib_ext.a
+[107/170] Building C object zephyr/drivers/pinctrl/CMakeFiles/drivers__pinctrl.dir/pinctrl_rpi_pico.c.obj
+[108/170] Building C object zephyr/drivers/reset/CMakeFiles/drivers__reset.dir/reset_rpi_pico.c.obj
+[109/170] Linking C static library zephyr/lib/libc/common/liblib__libc__common.a
+[110/170] Linking C static library zephyr/lib/libc/picolibc/liblib__libc__picolibc.a
+[111/170] Building C object zephyr/drivers/serial/CMakeFiles/drivers__serial.dir/uart_pl011.c.obj
+[112/170] Building C object zephyr/drivers/timer/CMakeFiles/drivers__timer.dir/sys_clock_init.c.obj
+[113/170] Building C object zephyr/drivers/timer/CMakeFiles/drivers__timer.dir/cortex_m_systick.c.obj
+[114/170] Linking C static library zephyr/drivers/reset/libdrivers__reset.a
+[115/170] Linking C static library zephyr/drivers/gpio/libdrivers__gpio.a
+[116/170] Linking C static library zephyr/drivers/console/libdrivers__console.a
+[117/170] Building ASM object modules/hal_rpi_pico/CMakeFiles/modules__hal_rpi_pico.dir/__/__/bootloader/boot_stage2.S.obj
+[118/170] Linking C static library zephyr/drivers/pinctrl/libdrivers__pinctrl.a
+[119/170] Linking C static library zephyr/drivers/i2c/libdrivers__i2c.a
+[120/170] Building C object modules/hal_rpi_pico/CMakeFiles/modules__hal_rpi_pico.dir/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_clocks/clocks.c.obj
+[121/170] Building C object modules/hal_rpi_pico/CMakeFiles/modules__hal_rpi_pico.dir/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_xosc/xosc.c.obj
+[122/170] Building C object modules/hal_rpi_pico/CMakeFiles/modules__hal_rpi_pico.dir/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_pll/pll.c.obj
+[123/170] Building C object modules/hal_rpi_pico/CMakeFiles/modules__hal_rpi_pico.dir/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.obj
+[124/170] Linking C static library zephyr/drivers/timer/libdrivers__timer.a
+[125/170] Building C object modules/hal_rpi_pico/CMakeFiles/modules__hal_rpi_pico.dir/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_ticks/ticks.c.obj
+[126/170] Linking C static library zephyr/drivers/serial/libdrivers__serial.a
+[127/170] Building C object modules/hal_rpi_pico/CMakeFiles/modules__hal_rpi_pico.dir/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/pico_bootrom/bootrom.c.obj
+[128/170] Linking C static library zephyr/arch/arch/arm/core/cortex_m/libarch__arm__core__cortex_m.a
+[129/170] Building C object modules/hal_rpi_pico/CMakeFiles/modules__hal_rpi_pico.dir/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_gpio/gpio.c.obj
+[130/170] Building C object zephyr/kernel/CMakeFiles/kernel.dir/busy_wait.c.obj
+[131/170] Building C object zephyr/kernel/CMakeFiles/kernel.dir/main_weak.c.obj
+[132/170] Building C object zephyr/kernel/CMakeFiles/kernel.dir/device.c.obj
+[133/170] Building C object zephyr/kernel/CMakeFiles/kernel.dir/version.c.obj
+[134/170] Building C object modules/hal_rpi_pico/CMakeFiles/modules__hal_rpi_pico.dir/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2040/pico_platform/platform.c.obj
+[135/170] Building C object zephyr/kernel/CMakeFiles/kernel.dir/init.c.obj
+[136/170] Building C object zephyr/kernel/CMakeFiles/kernel.dir/kheap.c.obj
+[137/170] Building C object zephyr/kernel/CMakeFiles/kernel.dir/mem_slab.c.obj
+[138/170] Building C object zephyr/kernel/CMakeFiles/kernel.dir/float.c.obj
+[139/170] Building C object zephyr/kernel/CMakeFiles/kernel.dir/fatal.c.obj
+[140/170] Building C object zephyr/kernel/CMakeFiles/kernel.dir/mailbox.c.obj
+[141/170] Building C object zephyr/kernel/CMakeFiles/kernel.dir/idle.c.obj
+[142/170] Building C object zephyr/kernel/CMakeFiles/kernel.dir/mutex.c.obj
+[143/170] Building C object zephyr/kernel/CMakeFiles/kernel.dir/sem.c.obj
+[144/170] Building C object zephyr/kernel/CMakeFiles/kernel.dir/msg_q.c.obj
+[145/170] Building C object zephyr/kernel/CMakeFiles/kernel.dir/queue.c.obj
+[146/170] Building C object zephyr/kernel/CMakeFiles/kernel.dir/stack.c.obj
+[147/170] Building C object zephyr/kernel/CMakeFiles/kernel.dir/system_work_q.c.obj
+[148/170] Building C object zephyr/kernel/CMakeFiles/kernel.dir/condvar.c.obj
+[149/170] Building C object zephyr/kernel/CMakeFiles/kernel.dir/sched.c.obj
+[150/170] Building C object zephyr/kernel/CMakeFiles/kernel.dir/thread.c.obj
+[151/170] Building C object zephyr/kernel/CMakeFiles/kernel.dir/work.c.obj
+[152/170] Building C object zephyr/kernel/CMakeFiles/kernel.dir/sleep.c.obj
+[153/170] Building C object zephyr/kernel/CMakeFiles/kernel.dir/pipe.c.obj
+[154/170] Building C object zephyr/kernel/CMakeFiles/kernel.dir/timeout.c.obj
+[155/170] Building C object zephyr/kernel/CMakeFiles/kernel.dir/timeslicing.c.obj
+[156/170] Building C object zephyr/kernel/CMakeFiles/kernel.dir/timer.c.obj
+[157/170] Building C object zephyr/kernel/CMakeFiles/kernel.dir/scheduler.c.obj
+[158/170] Building C object zephyr/kernel/CMakeFiles/kernel.dir/mempool.c.obj
+[159/170] Linking C static library modules/hal_rpi_pico/libmodules__hal_rpi_pico.a
+[160/170] Building C object zephyr/kernel/CMakeFiles/kernel.dir/dynamic_disabled.c.obj
+[161/170] Building C object CMakeFiles/app.dir/src/lcdapi.c.obj
+FAILED: CMakeFiles/app.dir/src/lcdapi.c.obj 
+/usr/local/bin/ccache /opt/toolchains/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -DKERNEL -DK_HEAP_MEM_POOL_SIZE=0 -DPICOLIBC_LONG_LONG_PRINTF_SCANF -DPICO_RP2040 -D_POSIX_THREAD_SAFE_FUNCTIONS=200809L -D__LINUX_ERRNO_EXTENSIONS__ -D__PROGRAM_START -D__ZEPHYR__=1 -I/workdir/testi2/include -I/workdir/zephyrproject/zephyr/include -I/workdir/testi2/build/zephyr/include/generated -I/workdir/zephyrproject/zephyr/soc/raspberrypi/rpi_pico -I/workdir/zephyrproject/zephyr/lib/libc/picolibc/include -I/workdir/zephyrproject/zephyr/soc/raspberrypi/rpi_pico/common/. -I/workdir/zephyrproject/zephyr/soc/raspberrypi/rpi_pico/rp2040/. -I/workdir/zephyrproject/zephyr/subsys/portability/posix/c_lib_ext/getopt -I/workdir/zephyrproject/zephyr/modules/cmsis_6/. -I/workdir/zephyrproject/modules/hal/cmsis_6/CMSIS/Core/Include -I/workdir/zephyrproject/zephyr/modules/hal_rpi_pico -I/workdir/zephyrproject/modules/hal/rpi_pico/src/common/boot_picobin_headers/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/common/boot_picoboot_headers/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/common/pico_base_headers/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/common/pico_binary_info/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/common/pico_util/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/boot_bootrom_headers/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_base/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_boot_lock/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_clocks/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_irq/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_pll/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_rcp/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_resets/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_sync_spin_lock/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_sync/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_ticks/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_timer/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_watchdog/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_xosc/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/pico_bootrom/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/pico_flash/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/pico_platform_common/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/pico_platform_compiler/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/pico_platform_panic/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/pico_platform_sections/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2040/hardware_regs/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2040/hardware_structs/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2040/pico_platform/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2040/boot_stage2/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_gpio/include -isystem /workdir/zephyrproject/zephyr/lib/libc/common/include -fno-strict-aliasing -Os -imacros /workdir/testi2/build/zephyr/include/generated/zephyr/autoconf.h -fno-printf-return-value -fno-common -g -gdwarf-4 -fdiagnostics-color=always -mcpu=cortex-m0plus -mthumb -mabi=aapcs -mfp16-format=ieee -mtp=soft --sysroot=/opt/toolchains/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/arm-zephyr-eabi -imacros /workdir/zephyrproject/zephyr/include/zephyr/toolchain/zephyr_stdint.h -Wall -Wformat -Wformat-security -Wno-format-zero-length -Wdouble-promotion -Wno-pointer-sign -Wpointer-arith -Wexpansion-to-defined -Wno-unused-but-set-variable -Werror=implicit-int -fno-pic -fno-pie -fno-asynchronous-unwind-tables -ftls-model=local-exec -fno-reorder-functions --param=min-pagesize=0 -fno-defer-pop -fmacro-prefix-map=/workdir/testi2=CMAKE_SOURCE_DIR -fmacro-prefix-map=/workdir/zephyrproject/zephyr=ZEPHYR_BASE -fmacro-prefix-map=/workdir/zephyrproject=WEST_TOPDIR -ffunction-sections -fdata-sections -specs=picolibc.specs -std=c17 -MD -MT CMakeFiles/app.dir/src/lcdapi.c.obj -MF CMakeFiles/app.dir/src/lcdapi.c.obj.d -o CMakeFiles/app.dir/src/lcdapi.c.obj -c /workdir/testi2/src/lcdapi.c
+/workdir/testi2/src/lcdapi.c: In function 'lcd_on_imp':
+/workdir/testi2/src/lcdapi.c:23:39: error: passing argument 2 of 'i2c_write_dt' makes pointer from integer without a cast [-Wint-conversion]
+   23 |     int ret = i2c_write_dt(&conf->lcd,0x08,1);
+      |                                       ^~~~
+      |                                       |
+      |                                       int
+In file included from /workdir/testi2/src/lcdapi.c:3:
+/workdir/zephyrproject/zephyr/include/zephyr/drivers/i2c.h:1541:47: note: expected 'const uint8_t *' {aka 'const unsigned char *'} but argument is of type 'int'
+ 1541 |                                const uint8_t *buf, uint32_t num_bytes)
+      |                                ~~~~~~~~~~~~~~~^~~
+/workdir/testi2/src/lcdapi.c: At top level:
+/workdir/testi2/src/lcdapi.c:55:1: error: expected ',' or ';' before 'static'
+   55 | static int lcd_init(const struct device *dev){
+      | ^~~~~~
+/workdir/testi2/src/lcdapi.c:79:6: error: 'const struct lcd_config' has no member named 'i2c'
+   79 |     .i2c = I2C_DT_SPEC_GET(LCD_NODE),
+      |      ^~~
+In file included from /workdir/zephyrproject/zephyr/include/zephyr/toolchain/gcc.h:98,
+                 from /workdir/zephyrproject/zephyr/include/zephyr/toolchain.h:65,
+                 from /workdir/zephyrproject/zephyr/include/zephyr/kernel_includes.h:23,
+                 from /workdir/zephyrproject/zephyr/include/zephyr/kernel.h:17,
+                 from /workdir/testi2/src/lcdapi.c:1:
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util.h:89:78: error: pasting ")" and "_90" does not give a valid preprocessing token
+   89 | #define ZERO_OR_COMPILE_ERROR(cond) ((int)sizeof(char[1 - (2 * !(cond))]) - 1)
+      |                                                                              ^
+/workdir/zephyrproject/zephyr/include/zephyr/toolchain/common.h:169:26: note: in definition of macro '_DO_CONCAT'
+  169 | #define _DO_CONCAT(x, y) x ## y
+      |                          ^
+/workdir/zephyrproject/zephyr/include/zephyr/device.h:1234:9: note: in expansion of macro '_CONCAT'
+ 1234 |         _CONCAT(INIT_LEVEL_ORD(level), _##prio)
+      |         ^~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:69:53: note: in expansion of macro '__DEBRACKET'
+   69 | #define __GET_ARG2_DEBRACKET(ignore_this, val, ...) __DEBRACKET val
+      |                                                     ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:64:9: note: in expansion of macro '__GET_ARG2_DEBRACKET'
+   64 |         __GET_ARG2_DEBRACKET(one_or_two_args _if_code, _else_code)
+      |         ^~~~~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:59:9: note: in expansion of macro '__COND_CODE'
+   59 |         __COND_CODE(_XXXX##_flag, _if_1_code, _else_code)
+      |         ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:93:9: note: in expansion of macro 'Z_COND_CODE_1'
+   93 |         Z_COND_CODE_1(flag0, (__DEBRACKET value0), (Z_COND_CASE_1_N_10(__VA_ARGS__)))
+      |         ^~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:69:53: note: in expansion of macro '__DEBRACKET'
+   69 | #define __GET_ARG2_DEBRACKET(ignore_this, val, ...) __DEBRACKET val
+      |                                                     ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:64:9: note: in expansion of macro '__GET_ARG2_DEBRACKET'
+   64 |         __GET_ARG2_DEBRACKET(one_or_two_args _if_code, _else_code)
+      |         ^~~~~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:59:9: note: in expansion of macro '__COND_CODE'
+   59 |         __COND_CODE(_XXXX##_flag, _if_1_code, _else_code)
+      |         ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:91:9: note: in expansion of macro 'Z_COND_CODE_1'
+   91 |         Z_COND_CODE_1(flag0, (__DEBRACKET value0), (Z_COND_CASE_1_N_8(__VA_ARGS__)))
+      |         ^~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:69:53: note: in expansion of macro '__DEBRACKET'
+   69 | #define __GET_ARG2_DEBRACKET(ignore_this, val, ...) __DEBRACKET val
+      |                                                     ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:64:9: note: in expansion of macro '__GET_ARG2_DEBRACKET'
+   64 |         __GET_ARG2_DEBRACKET(one_or_two_args _if_code, _else_code)
+      |         ^~~~~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:59:9: note: in expansion of macro '__COND_CODE'
+   59 |         __COND_CODE(_XXXX##_flag, _if_1_code, _else_code)
+      |         ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:89:9: note: in expansion of macro 'Z_COND_CODE_1'
+   89 |         Z_COND_CODE_1(flag0, (__DEBRACKET value0), (Z_COND_CASE_1_N_6(__VA_ARGS__)))
+      |         ^~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:69:53: note: in expansion of macro '__DEBRACKET'
+   69 | #define __GET_ARG2_DEBRACKET(ignore_this, val, ...) __DEBRACKET val
+      |                                                     ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:64:9: note: in expansion of macro '__GET_ARG2_DEBRACKET'
+   64 |         __GET_ARG2_DEBRACKET(one_or_two_args _if_code, _else_code)
+      |         ^~~~~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:59:9: note: in expansion of macro '__COND_CODE'
+   59 |         __COND_CODE(_XXXX##_flag, _if_1_code, _else_code)
+      |         ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:87:9: note: in expansion of macro 'Z_COND_CODE_1'
+   87 |         Z_COND_CODE_1(flag0, (__DEBRACKET value0), (Z_COND_CASE_1_N_4(__VA_ARGS__)))
+      |         ^~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:69:53: note: in expansion of macro '__DEBRACKET'
+   69 | #define __GET_ARG2_DEBRACKET(ignore_this, val, ...) __DEBRACKET val
+      |                                                     ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:64:9: note: in expansion of macro '__GET_ARG2_DEBRACKET'
+   64 |         __GET_ARG2_DEBRACKET(one_or_two_args _if_code, _else_code)
+      |         ^~~~~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:59:9: note: in expansion of macro '__COND_CODE'
+   59 |         __COND_CODE(_XXXX##_flag, _if_1_code, _else_code)
+      |         ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:85:9: note: in expansion of macro 'Z_COND_CODE_1'
+   85 |         Z_COND_CODE_1(flag0, (__DEBRACKET value0), (Z_COND_CASE_1_N_2(__VA_ARGS__)))
+      |         ^~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:69:53: note: in expansion of macro '__DEBRACKET'
+   69 | #define __GET_ARG2_DEBRACKET(ignore_this, val, ...) __DEBRACKET val
+      |                                                     ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:64:9: note: in expansion of macro '__GET_ARG2_DEBRACKET'
+   64 |         __GET_ARG2_DEBRACKET(one_or_two_args _if_code, _else_code)
+      |         ^~~~~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:59:9: note: in expansion of macro '__COND_CODE'
+   59 |         __COND_CODE(_XXXX##_flag, _if_1_code, _else_code)
+      |         ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:83:9: note: in expansion of macro 'Z_COND_CODE_1'
+   83 |         Z_COND_CODE_1(flag0, (__DEBRACKET value0), (__DEBRACKET _default))
+      |         ^~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:83:53: note: in expansion of macro '__DEBRACKET'
+   83 |         Z_COND_CODE_1(flag0, (__DEBRACKET value0), (__DEBRACKET _default))
+      |                                                     ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:85:53: note: in expansion of macro 'Z_COND_CASE_1_N_2'
+   85 |         Z_COND_CODE_1(flag0, (__DEBRACKET value0), (Z_COND_CASE_1_N_2(__VA_ARGS__)))
+      |                                                     ^~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:87:53: note: in expansion of macro 'Z_COND_CASE_1_N_4'
+   87 |         Z_COND_CODE_1(flag0, (__DEBRACKET value0), (Z_COND_CASE_1_N_4(__VA_ARGS__)))
+      |                                                     ^~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:89:53: note: in expansion of macro 'Z_COND_CASE_1_N_6'
+   89 |         Z_COND_CODE_1(flag0, (__DEBRACKET value0), (Z_COND_CASE_1_N_6(__VA_ARGS__)))
+      |                                                     ^~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:91:53: note: in expansion of macro 'Z_COND_CASE_1_N_8'
+   91 |         Z_COND_CODE_1(flag0, (__DEBRACKET value0), (Z_COND_CASE_1_N_8(__VA_ARGS__)))
+      |                                                     ^~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:93:53: note: in expansion of macro 'Z_COND_CASE_1_N_10'
+   93 |         Z_COND_CODE_1(flag0, (__DEBRACKET value0), (Z_COND_CASE_1_N_10(__VA_ARGS__)))
+      |                                                     ^~~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:146:36: note: in expansion of macro 'Z_COND_CASE_1_N_12'
+  146 | #define UTIL_PRIMITIVE_CAT(a, ...) a##__VA_ARGS__
+      |                                    ^
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:76:9: note: in expansion of macro 'Z_COND_CASE_1_CAT_N'
+   76 |         Z_COND_CASE_1_CAT_N(NUM_VA_ARGS_LESS_1(__VA_ARGS__), __VA_ARGS__)
+      |         ^~~~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_macro.h:251:9: note: in expansion of macro 'Z_COND_CASE_1'
+  251 |         Z_COND_CASE_1(__VA_ARGS__)
+      |         ^~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/init.h:126:9: note: in expansion of macro 'COND_CASE_1'
+  126 |         COND_CASE_1(Z_INIT_EARLY_##level, (Z_INIT_ORD_EARLY),                  \
+      |         ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/init.h:132:22: note: in expansion of macro 'ZERO_OR_COMPILE_ERROR'
+  132 |                     (ZERO_OR_COMPILE_ERROR(0)))
+      |                      ^~~~~~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/device.h:1234:17: note: in expansion of macro 'INIT_LEVEL_ORD'
+ 1234 |         _CONCAT(INIT_LEVEL_ORD(level), _##prio)
+      |                 ^~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/device.h:1261:17: note: in expansion of macro 'Z_DEVICE_SECTION_NAME'
+ 1261 |                 Z_DEVICE_SECTION_NAME(level, prio), DEVICE_NAME_GET(dev_id)) =                     \
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/device.h:1328:9: note: in expansion of macro 'Z_DEVICE_BASE_DEFINE'
+ 1328 |         Z_DEVICE_BASE_DEFINE(node_id, dev_id, name, init_fn, deinit_fn, flags,  \
+      |         ^~~~~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/device.h:246:9: note: in expansion of macro 'Z_DEVICE_DEFINE'
+  246 |         Z_DEVICE_DEFINE(node_id, Z_DEVICE_DT_DEV_ID(node_id),                  \
+      |         ^~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/device.h:261:9: note: in expansion of macro 'DEVICE_DT_DEINIT_DEFINE'
+  261 |         DEVICE_DT_DEINIT_DEFINE(node_id, init_fn, NULL, pm, data, config,      \
+      |         ^~~~~~~~~~~~~~~~~~~~~~~
+/workdir/testi2/src/lcdapi.c:84:1: note: in expansion of macro 'DEVICE_DT_DEFINE'
+   84 | DEVICE_DT_DEFINE(
+      | ^~~~~~~~~~~~~~~~
+In file included from /workdir/zephyrproject/zephyr/include/zephyr/sw_isr_table.h:18,
+                 from /workdir/zephyrproject/zephyr/include/zephyr/arch/arm/irq.h:20,
+                 from /workdir/zephyrproject/zephyr/include/zephyr/arch/arm/arch.h:24,
+                 from /workdir/zephyrproject/zephyr/include/zephyr/arch/cpu.h:19,
+                 from /workdir/zephyrproject/zephyr/include/zephyr/kernel_includes.h:36:
+/workdir/testi2/src/lcdapi.c:86:5: error: 'lcd_init' undeclared here (not in a function); did you mean 'lcd_on'?
+   86 |     lcd_init,
+      |     ^~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/device.h:1177:26: note: in definition of macro 'Z_DEVICE_OPS'
+ 1177 |                 .init = (init_fn_),                                            \
+      |                          ^~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/device.h:1262:17: note: in expansion of macro 'Z_DEVICE_INIT'
+ 1262 |                 Z_DEVICE_INIT(name, init_fn, deinit_fn, flags, pm, data, config, api, state, deps, \
+      |                 ^~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/device.h:1328:9: note: in expansion of macro 'Z_DEVICE_BASE_DEFINE'
+ 1328 |         Z_DEVICE_BASE_DEFINE(node_id, dev_id, name, init_fn, deinit_fn, flags,  \
+      |         ^~~~~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/device.h:246:9: note: in expansion of macro 'Z_DEVICE_DEFINE'
+  246 |         Z_DEVICE_DEFINE(node_id, Z_DEVICE_DT_DEV_ID(node_id),                  \
+      |         ^~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/device.h:261:9: note: in expansion of macro 'DEVICE_DT_DEINIT_DEFINE'
+  261 |         DEVICE_DT_DEINIT_DEFINE(node_id, init_fn, NULL, pm, data, config,      \
+      |         ^~~~~~~~~~~~~~~~~~~~~~~
+/workdir/testi2/src/lcdapi.c:84:1: note: in expansion of macro 'DEVICE_DT_DEFINE'
+   84 | DEVICE_DT_DEFINE(
+      | ^~~~~~~~~~~~~~~~
+In file included from /workdir/zephyrproject/zephyr/include/zephyr/sys/util_macro.h:34,
+                 from /workdir/zephyrproject/zephyr/include/zephyr/sys/util.h:17,
+                 from /workdir/zephyrproject/zephyr/include/zephyr/sys/atomic.h:24,
+                 from /workdir/zephyrproject/zephyr/include/zephyr/kernel_includes.h:25:
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util.h:89:39: error: expected identifier or '(' before 'int'
+   89 | #define ZERO_OR_COMPILE_ERROR(cond) ((int)sizeof(char[1 - (2 * !(cond))]) - 1)
+      |                                       ^~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:72:26: note: in definition of macro '__DEBRACKET'
+   72 | #define __DEBRACKET(...) __VA_ARGS__
+      |                          ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:64:9: note: in expansion of macro '__GET_ARG2_DEBRACKET'
+   64 |         __GET_ARG2_DEBRACKET(one_or_two_args _if_code, _else_code)
+      |         ^~~~~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:59:9: note: in expansion of macro '__COND_CODE'
+   59 |         __COND_CODE(_XXXX##_flag, _if_1_code, _else_code)
+      |         ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:87:9: note: in expansion of macro 'Z_COND_CODE_1'
+   87 |         Z_COND_CODE_1(flag0, (__DEBRACKET value0), (Z_COND_CASE_1_N_4(__VA_ARGS__)))
+      |         ^~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:69:53: note: in expansion of macro '__DEBRACKET'
+   69 | #define __GET_ARG2_DEBRACKET(ignore_this, val, ...) __DEBRACKET val
+      |                                                     ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:64:9: note: in expansion of macro '__GET_ARG2_DEBRACKET'
+   64 |         __GET_ARG2_DEBRACKET(one_or_two_args _if_code, _else_code)
+      |         ^~~~~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:59:9: note: in expansion of macro '__COND_CODE'
+   59 |         __COND_CODE(_XXXX##_flag, _if_1_code, _else_code)
+      |         ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:85:9: note: in expansion of macro 'Z_COND_CODE_1'
+   85 |         Z_COND_CODE_1(flag0, (__DEBRACKET value0), (Z_COND_CASE_1_N_2(__VA_ARGS__)))
+      |         ^~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:69:53: note: in expansion of macro '__DEBRACKET'
+   69 | #define __GET_ARG2_DEBRACKET(ignore_this, val, ...) __DEBRACKET val
+      |                                                     ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:64:9: note: in expansion of macro '__GET_ARG2_DEBRACKET'
+   64 |         __GET_ARG2_DEBRACKET(one_or_two_args _if_code, _else_code)
+      |         ^~~~~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:59:9: note: in expansion of macro '__COND_CODE'
+   59 |         __COND_CODE(_XXXX##_flag, _if_1_code, _else_code)
+      |         ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:83:9: note: in expansion of macro 'Z_COND_CODE_1'
+   83 |         Z_COND_CODE_1(flag0, (__DEBRACKET value0), (__DEBRACKET _default))
+      |         ^~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:83:53: note: in expansion of macro '__DEBRACKET'
+   83 |         Z_COND_CODE_1(flag0, (__DEBRACKET value0), (__DEBRACKET _default))
+      |                                                     ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:85:53: note: in expansion of macro 'Z_COND_CASE_1_N_2'
+   85 |         Z_COND_CODE_1(flag0, (__DEBRACKET value0), (Z_COND_CASE_1_N_2(__VA_ARGS__)))
+      |                                                     ^~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:87:53: note: in expansion of macro 'Z_COND_CASE_1_N_4'
+   87 |         Z_COND_CODE_1(flag0, (__DEBRACKET value0), (Z_COND_CASE_1_N_4(__VA_ARGS__)))
+      |                                                     ^~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:146:36: note: in expansion of macro 'Z_COND_CASE_1_N_6'
+  146 | #define UTIL_PRIMITIVE_CAT(a, ...) a##__VA_ARGS__
+      |                                    ^
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:76:9: note: in expansion of macro 'Z_COND_CASE_1_CAT_N'
+   76 |         Z_COND_CASE_1_CAT_N(NUM_VA_ARGS_LESS_1(__VA_ARGS__), __VA_ARGS__)
+      |         ^~~~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_macro.h:251:9: note: in expansion of macro 'Z_COND_CASE_1'
+  251 |         Z_COND_CASE_1(__VA_ARGS__)
+      |         ^~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/device.h:1271:9: note: in expansion of macro 'COND_CASE_1'
+ 1271 |         COND_CASE_1(Z_INIT_PRE_KERNEL_1_##level, (),                           \
+      |         ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/device.h:1274:22: note: in expansion of macro 'ZERO_OR_COMPILE_ERROR'
+ 1274 |                     (ZERO_OR_COMPILE_ERROR(0)))
+      |                      ^~~~~~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/device.h:1286:9: note: in expansion of macro 'Z_DEVICE_CHECK_INIT_LEVEL'
+ 1286 |         Z_DEVICE_CHECK_INIT_LEVEL(level)                                                           \
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/device.h:1332:9: note: in expansion of macro 'Z_DEVICE_INIT_ENTRY_DEFINE'
+ 1332 |         Z_DEVICE_INIT_ENTRY_DEFINE(node_id, dev_id, level, prio);               \
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/device.h:246:9: note: in expansion of macro 'Z_DEVICE_DEFINE'
+  246 |         Z_DEVICE_DEFINE(node_id, Z_DEVICE_DT_DEV_ID(node_id),                  \
+      |         ^~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/device.h:261:9: note: in expansion of macro 'DEVICE_DT_DEINIT_DEFINE'
+  261 |         DEVICE_DT_DEINIT_DEFINE(node_id, init_fn, NULL, pm, data, config,      \
+      |         ^~~~~~~~~~~~~~~~~~~~~~~
+/workdir/testi2/src/lcdapi.c:84:1: note: in expansion of macro 'DEVICE_DT_DEFINE'
+   84 | DEVICE_DT_DEFINE(
+      | ^~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util.h:89:43: error: expected ')' before 'sizeof'
+   89 | #define ZERO_OR_COMPILE_ERROR(cond) ((int)sizeof(char[1 - (2 * !(cond))]) - 1)
+      |                                           ^~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:72:26: note: in definition of macro '__DEBRACKET'
+   72 | #define __DEBRACKET(...) __VA_ARGS__
+      |                          ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:64:9: note: in expansion of macro '__GET_ARG2_DEBRACKET'
+   64 |         __GET_ARG2_DEBRACKET(one_or_two_args _if_code, _else_code)
+      |         ^~~~~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:59:9: note: in expansion of macro '__COND_CODE'
+   59 |         __COND_CODE(_XXXX##_flag, _if_1_code, _else_code)
+      |         ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:87:9: note: in expansion of macro 'Z_COND_CODE_1'
+   87 |         Z_COND_CODE_1(flag0, (__DEBRACKET value0), (Z_COND_CASE_1_N_4(__VA_ARGS__)))
+      |         ^~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:69:53: note: in expansion of macro '__DEBRACKET'
+   69 | #define __GET_ARG2_DEBRACKET(ignore_this, val, ...) __DEBRACKET val
+      |                                                     ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:64:9: note: in expansion of macro '__GET_ARG2_DEBRACKET'
+   64 |         __GET_ARG2_DEBRACKET(one_or_two_args _if_code, _else_code)
+      |         ^~~~~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:59:9: note: in expansion of macro '__COND_CODE'
+   59 |         __COND_CODE(_XXXX##_flag, _if_1_code, _else_code)
+      |         ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:85:9: note: in expansion of macro 'Z_COND_CODE_1'
+   85 |         Z_COND_CODE_1(flag0, (__DEBRACKET value0), (Z_COND_CASE_1_N_2(__VA_ARGS__)))
+      |         ^~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:69:53: note: in expansion of macro '__DEBRACKET'
+   69 | #define __GET_ARG2_DEBRACKET(ignore_this, val, ...) __DEBRACKET val
+      |                                                     ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:64:9: note: in expansion of macro '__GET_ARG2_DEBRACKET'
+   64 |         __GET_ARG2_DEBRACKET(one_or_two_args _if_code, _else_code)
+      |         ^~~~~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:59:9: note: in expansion of macro '__COND_CODE'
+   59 |         __COND_CODE(_XXXX##_flag, _if_1_code, _else_code)
+      |         ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:83:9: note: in expansion of macro 'Z_COND_CODE_1'
+   83 |         Z_COND_CODE_1(flag0, (__DEBRACKET value0), (__DEBRACKET _default))
+      |         ^~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:83:53: note: in expansion of macro '__DEBRACKET'
+   83 |         Z_COND_CODE_1(flag0, (__DEBRACKET value0), (__DEBRACKET _default))
+      |                                                     ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:85:53: note: in expansion of macro 'Z_COND_CASE_1_N_2'
+   85 |         Z_COND_CODE_1(flag0, (__DEBRACKET value0), (Z_COND_CASE_1_N_2(__VA_ARGS__)))
+      |                                                     ^~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:87:53: note: in expansion of macro 'Z_COND_CASE_1_N_4'
+   87 |         Z_COND_CODE_1(flag0, (__DEBRACKET value0), (Z_COND_CASE_1_N_4(__VA_ARGS__)))
+      |                                                     ^~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:146:36: note: in expansion of macro 'Z_COND_CASE_1_N_6'
+  146 | #define UTIL_PRIMITIVE_CAT(a, ...) a##__VA_ARGS__
+      |                                    ^
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_internal.h:76:9: note: in expansion of macro 'Z_COND_CASE_1_CAT_N'
+   76 |         Z_COND_CASE_1_CAT_N(NUM_VA_ARGS_LESS_1(__VA_ARGS__), __VA_ARGS__)
+      |         ^~~~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/sys/util_macro.h:251:9: note: in expansion of macro 'Z_COND_CASE_1'
+  251 |         Z_COND_CASE_1(__VA_ARGS__)
+      |         ^~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/device.h:1271:9: note: in expansion of macro 'COND_CASE_1'
+ 1271 |         COND_CASE_1(Z_INIT_PRE_KERNEL_1_##level, (),                           \
+      |         ^~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/device.h:1274:22: note: in expansion of macro 'ZERO_OR_COMPILE_ERROR'
+ 1274 |                     (ZERO_OR_COMPILE_ERROR(0)))
+      |                      ^~~~~~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/device.h:1286:9: note: in expansion of macro 'Z_DEVICE_CHECK_INIT_LEVEL'
+ 1286 |         Z_DEVICE_CHECK_INIT_LEVEL(level)                                                           \
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/device.h:1332:9: note: in expansion of macro 'Z_DEVICE_INIT_ENTRY_DEFINE'
+ 1332 |         Z_DEVICE_INIT_ENTRY_DEFINE(node_id, dev_id, level, prio);               \
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/device.h:246:9: note: in expansion of macro 'Z_DEVICE_DEFINE'
+  246 |         Z_DEVICE_DEFINE(node_id, Z_DEVICE_DT_DEV_ID(node_id),                  \
+      |         ^~~~~~~~~~~~~~~
+/workdir/zephyrproject/zephyr/include/zephyr/device.h:261:9: note: in expansion of macro 'DEVICE_DT_DEINIT_DEFINE'
+  261 |         DEVICE_DT_DEINIT_DEFINE(node_id, init_fn, NULL, pm, data, config,      \
+      |         ^~~~~~~~~~~~~~~~~~~~~~~
+/workdir/testi2/src/lcdapi.c:84:1: note: in expansion of macro 'DEVICE_DT_DEFINE'
+   84 | DEVICE_DT_DEFINE(
+      | ^~~~~~~~~~~~~~~~
+/workdir/testi2/src/lcdapi.c: In function 'on':
+/workdir/testi2/src/lcdapi.c:97:15: error: invalid use of undefined type 'const struct lcd_api'
+   97 |     return api->on(dev);
+      |               ^~
+/workdir/testi2/src/lcdapi.c: In function 'off':
+/workdir/testi2/src/lcdapi.c:102:15: error: invalid use of undefined type 'const struct lcd_api'
+  102 |     return api->off(dev);
+      |               ^~
+/workdir/testi2/src/lcdapi.c: In function 'on':
+/workdir/testi2/src/lcdapi.c:98:1: warning: control reaches end of non-void function [-Wreturn-type]
+   98 | }
+      | ^
+/workdir/testi2/src/lcdapi.c: In function 'off':
+/workdir/testi2/src/lcdapi.c:103:1: warning: control reaches end of non-void function [-Wreturn-type]
+  103 | }
+      | ^
+[162/170] Linking C static library zephyr/kernel/libkernel.a
+[163/170] Building C object CMakeFiles/app.dir/src/main.c.obj
+FAILED: CMakeFiles/app.dir/src/main.c.obj 
+/usr/local/bin/ccache /opt/toolchains/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -DKERNEL -DK_HEAP_MEM_POOL_SIZE=0 -DPICOLIBC_LONG_LONG_PRINTF_SCANF -DPICO_RP2040 -D_POSIX_THREAD_SAFE_FUNCTIONS=200809L -D__LINUX_ERRNO_EXTENSIONS__ -D__PROGRAM_START -D__ZEPHYR__=1 -I/workdir/testi2/include -I/workdir/zephyrproject/zephyr/include -I/workdir/testi2/build/zephyr/include/generated -I/workdir/zephyrproject/zephyr/soc/raspberrypi/rpi_pico -I/workdir/zephyrproject/zephyr/lib/libc/picolibc/include -I/workdir/zephyrproject/zephyr/soc/raspberrypi/rpi_pico/common/. -I/workdir/zephyrproject/zephyr/soc/raspberrypi/rpi_pico/rp2040/. -I/workdir/zephyrproject/zephyr/subsys/portability/posix/c_lib_ext/getopt -I/workdir/zephyrproject/zephyr/modules/cmsis_6/. -I/workdir/zephyrproject/modules/hal/cmsis_6/CMSIS/Core/Include -I/workdir/zephyrproject/zephyr/modules/hal_rpi_pico -I/workdir/zephyrproject/modules/hal/rpi_pico/src/common/boot_picobin_headers/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/common/boot_picoboot_headers/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/common/pico_base_headers/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/common/pico_binary_info/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/common/pico_util/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/boot_bootrom_headers/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_base/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_boot_lock/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_clocks/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_irq/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_pll/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_rcp/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_resets/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_sync_spin_lock/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_sync/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_ticks/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_timer/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_watchdog/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_xosc/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/pico_bootrom/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/pico_flash/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/pico_platform_common/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/pico_platform_compiler/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/pico_platform_panic/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/pico_platform_sections/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2040/hardware_regs/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2040/hardware_structs/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2040/pico_platform/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2040/boot_stage2/include -I/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2_common/hardware_gpio/include -isystem /workdir/zephyrproject/zephyr/lib/libc/common/include -fno-strict-aliasing -Os -imacros /workdir/testi2/build/zephyr/include/generated/zephyr/autoconf.h -fno-printf-return-value -fno-common -g -gdwarf-4 -fdiagnostics-color=always -mcpu=cortex-m0plus -mthumb -mabi=aapcs -mfp16-format=ieee -mtp=soft --sysroot=/opt/toolchains/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/arm-zephyr-eabi -imacros /workdir/zephyrproject/zephyr/include/zephyr/toolchain/zephyr_stdint.h -Wall -Wformat -Wformat-security -Wno-format-zero-length -Wdouble-promotion -Wno-pointer-sign -Wpointer-arith -Wexpansion-to-defined -Wno-unused-but-set-variable -Werror=implicit-int -fno-pic -fno-pie -fno-asynchronous-unwind-tables -ftls-model=local-exec -fno-reorder-functions --param=min-pagesize=0 -fno-defer-pop -fmacro-prefix-map=/workdir/testi2=CMAKE_SOURCE_DIR -fmacro-prefix-map=/workdir/zephyrproject/zephyr=ZEPHYR_BASE -fmacro-prefix-map=/workdir/zephyrproject=WEST_TOPDIR -ffunction-sections -fdata-sections -specs=picolibc.specs -std=c17 -MD -MT CMakeFiles/app.dir/src/main.c.obj -MF CMakeFiles/app.dir/src/main.c.obj.d -o CMakeFiles/app.dir/src/main.c.obj -c /workdir/testi2/src/main.c
+/workdir/testi2/src/main.c: In function 'main':
+/workdir/testi2/src/main.c:16:30: error: macro "DEVICE_DT_DEFINE" requires 9 arguments, but only 1 given
+   16 |         if (!device_is_ready(LCD_DEVICE)) {
+      |                              ^~~~~~~~~~
+In file included from /workdir/zephyrproject/zephyr/include/zephyr/sw_isr_table.h:18,
+                 from /workdir/zephyrproject/zephyr/include/zephyr/arch/arm/irq.h:20,
+                 from /workdir/zephyrproject/zephyr/include/zephyr/arch/arm/arch.h:24,
+                 from /workdir/zephyrproject/zephyr/include/zephyr/arch/cpu.h:19,
+                 from /workdir/zephyrproject/zephyr/include/zephyr/kernel_includes.h:36,
+                 from /workdir/zephyrproject/zephyr/include/zephyr/kernel.h:17,
+                 from /workdir/testi2/src/main.c:1:
+/workdir/zephyrproject/zephyr/include/zephyr/device.h:259:9: note: macro "DEVICE_DT_DEFINE" defined here
+  259 | #define DEVICE_DT_DEFINE(node_id, init_fn, pm, data, config, level, prio, api, \
+      |         ^~~~~~~~~~~~~~~~
+/workdir/testi2/src/main.c:10:20: error: 'DEVICE_DT_DEFINE' undeclared (first use in this function)
+   10 | #define LCD_DEVICE DEVICE_DT_DEFINE(LCD_NODE)
+      |                    ^~~~~~~~~~~~~~~~
+/workdir/testi2/src/main.c:16:30: note: in expansion of macro 'LCD_DEVICE'
+   16 |         if (!device_is_ready(LCD_DEVICE)) {
+      |                              ^~~~~~~~~~
+/workdir/testi2/src/main.c:10:20: note: each undeclared identifier is reported only once for each function it appears in
+   10 | #define LCD_DEVICE DEVICE_DT_DEFINE(LCD_NODE)
+      |                    ^~~~~~~~~~~~~~~~
+/workdir/testi2/src/main.c:16:30: note: in expansion of macro 'LCD_DEVICE'
+   16 |         if (!device_is_ready(LCD_DEVICE)) {
+      |                              ^~~~~~~~~~
+ninja: build stopped: subcommand failed.
