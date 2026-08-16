@@ -1,7 +1,7 @@
 # ninja log v5
-1	14	1786774319784494024	CMakeFiles/boot_stage2.dir/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2040/boot_stage2/boot2_w25q080.S.obj	9b5507ecb9992b62
-14	49	1786774319816868960	boot_stage2	6dced74494bfb6f0
-14	49	1786774319816868960	boot_stage2.bin	6dced74494bfb6f0
-14	49	1786774319816868960	boot_stage2.S	6dced74494bfb6f0
-14	49	1786774319816868960	/workdir/testi2/build/bootloader/boot_stage2.bin	6dced74494bfb6f0
-14	49	1786774319816868960	/workdir/testi2/build/bootloader/boot_stage2.S	6dced74494bfb6f0
+1	16	1786866839799434486	CMakeFiles/boot_stage2.dir/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2040/boot_stage2/boot2_w25q080.S.obj	9b5507ecb9992b62
+16	53	1786866839833455628	boot_stage2	6dced74494bfb6f0
+16	53	1786866839833455628	boot_stage2.bin	6dced74494bfb6f0
+16	53	1786866839833455628	boot_stage2.S	6dced74494bfb6f0
+16	53	1786866839833455628	/workdir/testi2/build/bootloader/boot_stage2.bin	6dced74494bfb6f0
+16	53	1786866839833455628	/workdir/testi2/build/bootloader/boot_stage2.S	6dced74494bfb6f0

@@ -20,6 +20,7 @@ int main(void)
 
     printk("Custom LCD Drivers initialized \n");
 
+    
     while(1){
         printk("ON LCD \n");
         lcd_on(LCD_DEVICE);
@@ -27,6 +28,9 @@ int main(void)
         printk("OFF LCD \n");
         lcd_off(LCD_DEVICE);
         k_sleep(K_SECONDS(1)); 
+        lcd_show(LCD_DEVICE,"VANAKKAM !...");
+        k_sleep(K_SECONDS(5));
+        lcd_clear(LCD_DEVICE);
     }
     return 0;
 }
