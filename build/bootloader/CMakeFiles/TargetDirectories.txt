@@ -1,3 +1,3 @@
-/workdir/testi2/build/bootloader/CMakeFiles/boot_stage2.dir
-/workdir/testi2/build/bootloader/CMakeFiles/edit_cache.dir
-/workdir/testi2/build/bootloader/CMakeFiles/rebuild_cache.dir
+/workdir/lcd1602/build/bootloader/CMakeFiles/boot_stage2.dir
+/workdir/lcd1602/build/bootloader/CMakeFiles/edit_cache.dir
+/workdir/lcd1602/build/bootloader/CMakeFiles/rebuild_cache.dir

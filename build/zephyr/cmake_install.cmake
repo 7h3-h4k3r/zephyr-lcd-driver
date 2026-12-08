@@ -39,356 +39,356 @@ endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/zephyr/arch/cmake_install.cmake")
+  include("/workdir/lcd1602/build/zephyr/arch/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/zephyr/lib/cmake_install.cmake")
+  include("/workdir/lcd1602/build/zephyr/lib/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/zephyr/soc/cmake_install.cmake")
+  include("/workdir/lcd1602/build/zephyr/soc/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/zephyr/boards/cmake_install.cmake")
+  include("/workdir/lcd1602/build/zephyr/boards/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/zephyr/subsys/cmake_install.cmake")
+  include("/workdir/lcd1602/build/zephyr/subsys/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/zephyr/drivers/cmake_install.cmake")
+  include("/workdir/lcd1602/build/zephyr/drivers/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/acpica/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/acpica/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/cmsis/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/cmsis/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/cmsis-dsp/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/cmsis-dsp/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/cmsis-nn/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/cmsis-nn/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/cmsis_6/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/cmsis_6/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/dhara/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/dhara/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/fatfs/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/fatfs/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/adi/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/adi/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/hal_afbr/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/hal_afbr/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/hal_ambiq/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/hal_ambiq/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/atmel/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/atmel/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/hal_bouffalolab/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/hal_bouffalolab/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/hal_espressif/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/hal_espressif/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/hal_ethos_u/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/hal_ethos_u/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/hal_gigadevice/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/hal_gigadevice/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/hal_infineon/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/hal_infineon/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/hal_intel/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/hal_intel/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/microchip/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/microchip/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/hal_nordic/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/hal_nordic/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/nuvoton/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/nuvoton/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/hal_nxp/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/hal_nxp/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/openisa/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/openisa/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/quicklogic/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/quicklogic/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/hal_realtek/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/hal_realtek/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/hal_renesas/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/hal_renesas/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/hal_rpi_pico/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/hal_rpi_pico/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/hal_sifli/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/hal_sifli/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/hal_silabs/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/hal_silabs/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/hal_st/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/hal_st/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/hal_stm32/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/hal_stm32/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/hal_tdk/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/hal_tdk/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/hal_telink/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/hal_telink/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/ti/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/ti/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/hal_wch/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/hal_wch/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/hal_wurthelektronik/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/hal_wurthelektronik/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/xtensa/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/xtensa/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/hostap/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/hostap/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/liblc3/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/liblc3/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/libmctp/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/libmctp/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/libmetal/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/libmetal/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/libsbc/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/libsbc/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/littlefs/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/littlefs/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/lora-basics-modem/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/lora-basics-modem/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/loramac-node/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/loramac-node/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/lvgl/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/lvgl/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/mbedtls/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/mbedtls/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/mcuboot/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/mcuboot/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/mipi-sys-t/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/mipi-sys-t/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/nanopb/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/nanopb/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/nrf_wifi/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/nrf_wifi/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/open-amp/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/open-amp/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/openthread/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/openthread/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/percepio/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/percepio/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/picolibc/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/picolibc/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/segger/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/segger/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/trusted-firmware-a/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/trusted-firmware-a/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/trusted-firmware-m/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/trusted-firmware-m/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/uoscore-uedhoc/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/uoscore-uedhoc/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/zcbor/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/zcbor/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/xenlib/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/xenlib/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/modules/nrf_hw_models/cmake_install.cmake")
+  include("/workdir/lcd1602/build/modules/nrf_hw_models/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/zephyr/kernel/cmake_install.cmake")
+  include("/workdir/lcd1602/build/zephyr/kernel/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/zephyr/cmake/flash/cmake_install.cmake")
+  include("/workdir/lcd1602/build/zephyr/cmake/flash/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/zephyr/cmake/usage/cmake_install.cmake")
+  include("/workdir/lcd1602/build/zephyr/cmake/usage/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/zephyr/cmake/reports/cmake_install.cmake")
+  include("/workdir/lcd1602/build/zephyr/cmake/reports/cmake_install.cmake")
 endif()
 

@@ -42,7 +42,7 @@ rule CUSTOM_COMMAND
 # Rule for re-running cmake.
 
 rule RERUN_CMAKE
-  command = /usr/bin/cmake --regenerate-during-build -S/workdir/zephyrproject/zephyr/modules/hal_rpi_pico/bootloader -B/workdir/testi2/build/bootloader
+  command = /usr/bin/cmake --regenerate-during-build -S/workdir/zephyrproject/zephyr/modules/hal_rpi_pico/bootloader -B/workdir/lcd1602/build/bootloader
   description = Re-running CMake...
   generator = 1
 

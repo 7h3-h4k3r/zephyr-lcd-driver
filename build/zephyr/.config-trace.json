@@ -6,7 +6,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.dts",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.dts",
       1203
     ]
   ],
@@ -17,7 +17,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.dts",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.dts",
       1358
     ]
   ],
@@ -28,7 +28,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.dts",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.dts",
       1573
     ]
   ],
@@ -39,7 +39,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.dts",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.dts",
       1578
     ]
   ],
@@ -50,7 +50,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.dts",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.dts",
       1658
     ]
   ],
@@ -61,7 +61,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.dts",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.dts",
       3598
     ]
   ],
@@ -72,7 +72,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.dts",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.dts",
       6633
     ]
   ],
@@ -83,7 +83,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.dts",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.dts",
       10593
     ]
   ],
@@ -94,7 +94,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.dts",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.dts",
       10603
     ]
   ],
@@ -105,7 +105,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.dts",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.dts",
       10608
     ]
   ],
@@ -116,7 +116,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.dts",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.dts",
       10613
     ]
   ],
@@ -127,7 +127,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.dts",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.dts",
       10623
     ]
   ],
@@ -138,7 +138,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.dts",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.dts",
       10628
     ]
   ],
@@ -149,7 +149,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.dts",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.dts",
       10633
     ]
   ],
@@ -160,7 +160,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.dts",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.dts",
       10638
     ]
   ],
@@ -171,7 +171,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.dts",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.dts",
       10643
     ]
   ],
@@ -182,7 +182,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.dts",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.dts",
       10658
     ]
   ],
@@ -193,7 +193,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.dts",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.dts",
       10683
     ]
   ],
@@ -204,7 +204,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.dts",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.dts",
       10693
     ]
   ],
@@ -215,7 +215,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.dts",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.dts",
       10703
     ]
   ],
@@ -226,7 +226,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.dts",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.dts",
       10708
     ]
   ],
@@ -237,7 +237,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.dts",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.dts",
       10718
     ]
   ],
@@ -248,7 +248,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.dts",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.dts",
       10723
     ]
   ],
@@ -259,7 +259,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.dts",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.dts",
       10738
     ]
   ],
@@ -270,7 +270,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.dts",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.dts",
       10743
     ]
   ],
@@ -281,7 +281,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.dts",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.dts",
       10753
     ]
   ],
@@ -292,7 +292,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.dts",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.dts",
       10758
     ]
   ],
@@ -303,7 +303,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.dts",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.dts",
       10763
     ]
   ],
@@ -314,7 +314,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.dts",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.dts",
       13573
     ]
   ],
@@ -325,7 +325,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.dts",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.dts",
       13663
     ]
   ],
@@ -336,7 +336,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.dts",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.dts",
       18013
     ]
   ],
@@ -988,7 +988,7 @@
     "y",
     "assign",
     [
-      "/workdir/testi2/prj.conf",
+      "/workdir/lcd1602/prj.conf",
       1
     ]
   ],
@@ -1286,7 +1286,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       5
     ]
   ],
@@ -1297,7 +1297,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       11
     ]
   ],
@@ -1318,7 +1318,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       17
     ]
   ],
@@ -1337,7 +1337,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       23
     ]
   ],
@@ -1356,7 +1356,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       29
     ]
   ],
@@ -1385,7 +1385,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       35
     ]
   ],
@@ -1396,7 +1396,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       41
     ]
   ],
@@ -1407,7 +1407,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       45
     ]
   ],
@@ -1418,7 +1418,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       50
     ]
   ],
@@ -1429,7 +1429,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       59
     ]
   ],
@@ -1440,7 +1440,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       63
     ]
   ],
@@ -1451,7 +1451,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       68
     ]
   ],
@@ -1462,7 +1462,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       77
     ]
   ],
@@ -1481,7 +1481,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       86
     ]
   ],
@@ -1492,7 +1492,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       92
     ]
   ],
@@ -1503,7 +1503,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       98
     ]
   ],
@@ -1522,7 +1522,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       107
     ]
   ],
@@ -1533,7 +1533,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       111
     ]
   ],
@@ -1544,7 +1544,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       116
     ]
   ],
@@ -1555,7 +1555,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       123
     ]
   ],
@@ -1566,7 +1566,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       128
     ]
   ],
@@ -1593,7 +1593,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       135
     ]
   ],
@@ -1604,7 +1604,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       138
     ]
   ],
@@ -1615,7 +1615,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       143
     ]
   ],
@@ -1634,7 +1634,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       150
     ]
   ],
@@ -1666,7 +1666,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       158
     ]
   ],
@@ -1677,7 +1677,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       164
     ]
   ],
@@ -1688,7 +1688,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       173
     ]
   ],
@@ -1699,7 +1699,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       182
     ]
   ],
@@ -1710,7 +1710,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       186
     ]
   ],
@@ -1721,7 +1721,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       194
     ]
   ],
@@ -1740,7 +1740,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       200
     ]
   ],
@@ -1751,7 +1751,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       204
     ]
   ],
@@ -1762,7 +1762,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       209
     ]
   ],
@@ -1773,7 +1773,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       213
     ]
   ],
@@ -1784,7 +1784,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       216
     ]
   ],
@@ -1803,7 +1803,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       221
     ]
   ],
@@ -1814,7 +1814,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       227
     ]
   ],
@@ -1825,7 +1825,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       231
     ]
   ],
@@ -1836,7 +1836,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       234
     ]
   ],
@@ -1847,7 +1847,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       239
     ]
   ],
@@ -1866,7 +1866,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       245
     ]
   ],
@@ -1877,7 +1877,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       251
     ]
   ],
@@ -1888,7 +1888,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       257
     ]
   ],
@@ -1907,7 +1907,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       263
     ]
   ],
@@ -1918,7 +1918,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       269
     ]
   ],
@@ -1959,7 +1959,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       273
     ]
   ],
@@ -1970,7 +1970,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       276
     ]
   ],
@@ -1981,7 +1981,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       279
     ]
   ],
@@ -1992,7 +1992,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       284
     ]
   ],
@@ -2011,7 +2011,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       290
     ]
   ],
@@ -2030,7 +2030,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       297
     ]
   ],
@@ -2049,7 +2049,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       302
     ]
   ],
@@ -2068,7 +2068,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       308
     ]
   ],
@@ -2087,7 +2087,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       314
     ]
   ],
@@ -2098,7 +2098,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       318
     ]
   ],
@@ -2109,7 +2109,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       323
     ]
   ],
@@ -2138,7 +2138,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       327
     ]
   ],
@@ -2149,7 +2149,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       330
     ]
   ],
@@ -2160,7 +2160,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       335
     ]
   ],
@@ -2179,7 +2179,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       341
     ]
   ],
@@ -2190,7 +2190,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       347
     ]
   ],
@@ -2201,7 +2201,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       353
     ]
   ],
@@ -2220,7 +2220,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       359
     ]
   ],
@@ -2231,7 +2231,7 @@
     "y",
     "default",
     [
-      "/workdir/testi2/build/Kconfig/Kconfig.modules",
+      "/workdir/lcd1602/build/Kconfig/Kconfig.modules",
       363
     ]
   ],
@@ -4547,7 +4547,7 @@
     "y",
     "assign",
     [
-      "/workdir/testi2/prj.conf",
+      "/workdir/lcd1602/prj.conf",
       5
     ]
   ],

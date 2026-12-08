@@ -34,7 +34,7 @@ include CMakeFiles/rules.ninja
 #############################################
 # Logical path to working directory; prefix for absolute paths.
 
-cmake_ninja_workdir = /workdir/testi2/build/bootloader/
+cmake_ninja_workdir = /workdir/lcd1602/build/bootloader/
 # =============================================================================
 # Object build statements for EXECUTABLE target boot_stage2
 
@@ -65,7 +65,7 @@ build CMakeFiles/boot_stage2.dir/workdir/zephyrproject/modules/hal/rpi_pico/src/
 build boot_stage2 boot_stage2.bin boot_stage2.S | ${cmake_ninja_workdir}boot_stage2.bin ${cmake_ninja_workdir}boot_stage2.S: ASM_EXECUTABLE_LINKER__boot_stage2_ CMakeFiles/boot_stage2.dir/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2040/boot_stage2/boot2_w25q080.S.obj
   LINK_FLAGS = --specs=picolibc.specs -nostartfiles -T/workdir/zephyrproject/modules/hal/rpi_pico/src/rp2040/boot_stage2/boot_stage2.ld
   OBJECT_DIR = CMakeFiles/boot_stage2.dir
-  POST_BUILD = cd /workdir/testi2/build/bootloader && /opt/toolchains/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-objcopy -Obinary /workdir/testi2/build/bootloader/boot_stage2 boot_stage2.bin && cd /workdir/testi2/build/bootloader && /opt/python/venv/bin/python3 /workdir/zephyrproject/modules/hal/rpi_pico/src/rp2040/boot_stage2/pad_checksum -s 0xffffffff boot_stage2.bin /workdir/testi2/build/bootloader/boot_stage2.S
+  POST_BUILD = cd /workdir/lcd1602/build/bootloader && /opt/toolchains/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-objcopy -Obinary /workdir/lcd1602/build/bootloader/boot_stage2 boot_stage2.bin && cd /workdir/lcd1602/build/bootloader && /opt/python/venv/bin/python3 /workdir/zephyrproject/modules/hal/rpi_pico/src/rp2040/boot_stage2/pad_checksum -s 0xffffffff boot_stage2.bin /workdir/lcd1602/build/bootloader/boot_stage2.S
   PRE_LINK = :
   RESTAT = 1
   TARGET_COMPILE_PDB = CMakeFiles/boot_stage2.dir/
@@ -77,7 +77,7 @@ build boot_stage2 boot_stage2.bin boot_stage2.S | ${cmake_ninja_workdir}boot_sta
 # Utility command for edit_cache
 
 build CMakeFiles/edit_cache.util: CUSTOM_COMMAND
-  COMMAND = cd /workdir/testi2/build/bootloader && /usr/bin/cmake -E echo No\ interactive\ CMake\ dialog\ available.
+  COMMAND = cd /workdir/lcd1602/build/bootloader && /usr/bin/cmake -E echo No\ interactive\ CMake\ dialog\ available.
   DESC = No interactive CMake dialog available...
   restat = 1
 
@@ -88,7 +88,7 @@ build edit_cache: phony CMakeFiles/edit_cache.util
 # Utility command for rebuild_cache
 
 build CMakeFiles/rebuild_cache.util: CUSTOM_COMMAND
-  COMMAND = cd /workdir/testi2/build/bootloader && /usr/bin/cmake --regenerate-during-build -S/workdir/zephyrproject/zephyr/modules/hal_rpi_pico/bootloader -B/workdir/testi2/build/bootloader
+  COMMAND = cd /workdir/lcd1602/build/bootloader && /usr/bin/cmake --regenerate-during-build -S/workdir/zephyrproject/zephyr/modules/hal_rpi_pico/bootloader -B/workdir/lcd1602/build/bootloader
   DESC = Running CMake to regenerate build system...
   pool = console
   restat = 1
@@ -104,7 +104,7 @@ build rebuild_cache: phony CMakeFiles/rebuild_cache.util
 # =============================================================================
 
 #############################################
-# Folder: /workdir/testi2/build/bootloader
+# Folder: /workdir/lcd1602/build/bootloader
 
 build all: phony boot_stage2
 

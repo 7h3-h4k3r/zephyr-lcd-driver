@@ -865,7 +865,7 @@ pico_serial0: &uart0 {};
 };
 # 11 "/workdir/zephyrproject/zephyr/boards/raspberrypi/rpi_pico/rpi_pico.dts" 2
 # 0 "<command-line>" 2
-# 1 "/workdir/testi2/boards/rpi_pico.overlay" 1
+# 1 "/workdir/lcd1602/boards/rpi_pico.overlay" 1
 
 
 /{

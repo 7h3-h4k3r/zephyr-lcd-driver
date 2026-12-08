@@ -1,13 +1,13 @@
 linker_zephyr_pre0.cmd: \
  /workdir/zephyrproject/zephyr/soc/raspberrypi/rpi_pico/rp2040/linker.ld \
- /workdir/testi2/build/zephyr/include/generated/zephyr/autoconf.h \
+ /workdir/lcd1602/build/zephyr/include/generated/zephyr/autoconf.h \
  /workdir/zephyrproject/zephyr/include/zephyr/arch/arm/cortex_m/scripts/linker.ld \
  /workdir/zephyrproject/zephyr/include/zephyr/linker/sections.h \
  /workdir/zephyrproject/zephyr/include/zephyr/linker/section_tags.h \
  /workdir/zephyrproject/zephyr/include/zephyr/toolchain.h \
  /workdir/zephyrproject/zephyr/include/zephyr/toolchain/gcc.h \
  /workdir/zephyrproject/zephyr/include/zephyr/devicetree.h \
- /workdir/testi2/build/zephyr/include/generated/zephyr/devicetree_generated.h \
+ /workdir/lcd1602/build/zephyr/include/generated/zephyr/devicetree_generated.h \
  /workdir/zephyrproject/zephyr/include/zephyr/irq_multilevel.h \
  /workdir/zephyrproject/zephyr/include/zephyr/sys/util.h \
  /workdir/zephyrproject/zephyr/include/zephyr/sys/util_macro.h \
@@ -43,7 +43,7 @@ linker_zephyr_pre0.cmd: \
  /workdir/zephyrproject/zephyr/include/zephyr/linker/devicetree_regions.h \
  /workdir/zephyrproject/zephyr/include/zephyr/linker/linker-defs.h \
  /workdir/zephyrproject/zephyr/include/zephyr/toolchain/common.h \
- /workdir/testi2/build/zephyr/include/generated/zephyr/offsets.h \
+ /workdir/lcd1602/build/zephyr/include/generated/zephyr/offsets.h \
  /workdir/zephyrproject/zephyr/include/zephyr/linker/linker-tool.h \
  /workdir/zephyrproject/zephyr/include/zephyr/linker/linker-tool-gcc.h \
  /workdir/zephyrproject/zephyr/include/zephyr/kernel/mm.h \
@@ -51,7 +51,7 @@ linker_zephyr_pre0.cmd: \
  /workdir/zephyrproject/zephyr/include/zephyr/linker/linker-devnull.h \
  /workdir/zephyrproject/zephyr/include/zephyr/linker/rel-sections.ld \
  /workdir/zephyrproject/zephyr/include/zephyr/linker/llext-sections.ld \
- /workdir/testi2/build/zephyr/include/generated/snippets-rom-start.ld \
+ /workdir/lcd1602/build/zephyr/include/generated/snippets-rom-start.ld \
  /workdir/zephyrproject/zephyr/include/../arch/common/rom_start_address.ld \
  /workdir/zephyrproject/zephyr/include/../arch/common/fill_with_zeros.ld \
  /workdir/zephyrproject/zephyr/include/../arch/common/rom_start_offset.ld \
@@ -63,7 +63,7 @@ linker_zephyr_pre0.cmd: \
  /workdir/zephyrproject/zephyr/include/zephyr/linker/common-rom/common-rom-kernel-devices.ld \
  /workdir/zephyrproject/zephyr/include/zephyr/linker/iterable_sections.h \
  /workdir/zephyrproject/zephyr/include/zephyr/linker/device-deps.ld \
- /workdir/testi2/build/zephyr/include/generated/device-api-sections.ld \
+ /workdir/lcd1602/build/zephyr/include/generated/device-api-sections.ld \
  /workdir/zephyrproject/zephyr/include/zephyr/linker/common-rom/common-rom-ztest.ld \
  /workdir/zephyrproject/zephyr/include/zephyr/linker/common-rom/common-rom-init.ld \
  /workdir/zephyrproject/zephyr/include/zephyr/linker/common-rom/common-rom-net.ld \
@@ -72,24 +72,24 @@ linker_zephyr_pre0.cmd: \
  /workdir/zephyrproject/zephyr/include/zephyr/linker/common-rom/common-rom-debug.ld \
  /workdir/zephyrproject/zephyr/include/zephyr/linker/common-rom/common-rom-interrupt-controllers.ld \
  /workdir/zephyrproject/zephyr/include/zephyr/linker/common-rom/common-rom-misc.ld \
- /workdir/testi2/build/zephyr/include/generated/snippets-rom-sections.ld \
+ /workdir/lcd1602/build/zephyr/include/generated/snippets-rom-sections.ld \
  /workdir/zephyrproject/zephyr/include/zephyr/linker/thread-local-storage.ld \
- /workdir/testi2/build/zephyr/include/generated/snippets-rodata.ld \
+ /workdir/lcd1602/build/zephyr/include/generated/snippets-rodata.ld \
  /workdir/zephyrproject/zephyr/include/../arch/arm/core/swi_tables.ld \
  /workdir/zephyrproject/zephyr/include/zephyr/linker/kobject-rom.ld \
  /workdir/zephyrproject/zephyr/include/zephyr/linker/cplusplus-rom.ld \
- /workdir/testi2/build/zephyr/include/generated/snippets-ram-sections.ld \
+ /workdir/lcd1602/build/zephyr/include/generated/snippets-ram-sections.ld \
  /workdir/zephyrproject/zephyr/include/../arch/common/ramfunc.ld \
- /workdir/testi2/build/zephyr/include/generated/snippets-ramfunc-section.ld \
- /workdir/testi2/build/zephyr/include/generated/snippets-rwdata.ld \
+ /workdir/lcd1602/build/zephyr/include/generated/snippets-ramfunc-section.ld \
+ /workdir/lcd1602/build/zephyr/include/generated/snippets-rwdata.ld \
  /workdir/zephyrproject/zephyr/include/zephyr/linker/common-ram.ld \
  /workdir/zephyrproject/zephyr/include/zephyr/linker/kobject-data.ld \
  /workdir/zephyrproject/zephyr/include/zephyr/linker/cplusplus-ram.ld \
- /workdir/testi2/build/zephyr/include/generated/snippets-data-sections.ld \
- /workdir/testi2/build/zephyr/include/generated/snippets-sections.ld \
+ /workdir/lcd1602/build/zephyr/include/generated/snippets-data-sections.ld \
+ /workdir/lcd1602/build/zephyr/include/generated/snippets-sections.ld \
  /workdir/zephyrproject/zephyr/include/zephyr/linker/intlist.ld \
  /workdir/zephyrproject/zephyr/include/zephyr/linker/debug-sections.ld \
  /workdir/zephyrproject/zephyr/include/zephyr/linker/common-noinit.ld \
- /workdir/testi2/build/zephyr/include/generated/snippets-noinit.ld \
+ /workdir/lcd1602/build/zephyr/include/generated/snippets-noinit.ld \
  /workdir/zephyrproject/zephyr/include/zephyr/linker/kobject-priv-stacks.ld \
  /workdir/zephyrproject/zephyr/include/zephyr/linker/ram-end.ld

@@ -39,11 +39,11 @@ endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/zephyr/soc/soc/rp2040/common/cmake_install.cmake")
+  include("/workdir/lcd1602/build/zephyr/soc/soc/rp2040/common/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/workdir/testi2/build/zephyr/soc/soc/rp2040/rp2040/cmake_install.cmake")
+  include("/workdir/lcd1602/build/zephyr/soc/soc/rp2040/rp2040/cmake_install.cmake")
 endif()
 

@@ -29,4 +29,4 @@ empty_file.o: /workdir/zephyrproject/zephyr/misc/empty_file.c \
  /workdir/zephyrproject/zephyr/boards/raspberrypi/rpi_pico/../common/rpi_pico-pinctrl-common.dtsi \
  /workdir/zephyrproject/zephyr/include/zephyr/dt-bindings/pwm/pwm.h \
  /workdir/zephyrproject/zephyr/boards/raspberrypi/rpi_pico/../common/rpi_pico-led.dtsi \
- /workdir/testi2/boards/rpi_pico.overlay
+ /workdir/lcd1602/boards/rpi_pico.overlay
